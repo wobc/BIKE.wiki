@@ -2,8 +2,8 @@ Welcome to the not-a-lab wiki!
 
 - [Bureaucracy](#bureaucracy)
 - [Online resources](#online-resources)
-* How do I get access to Google services?
-* How do I set up an online meeting?
+  * How do I get access to Google services?
+  * How do I set up an online meeting?
 - [Infrastructure](#infrastructure)
   * How do I get an office?
   * How can I book a CIMCYC meeting room/seminar/conference room?
