@@ -1,15 +1,30 @@
 Welcome to the not-a-lab wiki!
 
 - [Bureaucracy](#bureaucracy)
+- [Online resources](#online resources)
 - [Infrastructure](#infrastructure)
-  * [**How do I get an office?**](#--how-do-i-get-an-office---)
-  * [**How can I book a CIMCYC meeting room/seminar/conference room?**](#--how-can-i-book-a-cimcyc-meeting-room-seminar-conference-room---)
-  * [**Are there any available spaces for casual meetings?**](#--are-there-any-available-spaces-for-casual-meetings---)
+  * How do I get an office?
+  * How can I book a CIMCYC meeting room/seminar/conference room?
+  * Are there any available spaces for casual meetings?
 - [Teaching](#teaching)
 
 
 
 ## Bureaucracy
+
+## Online resources
+### **How do I get access to Google services?** 
+* Go to the [Oficina Virtual](https://oficinavirtual.ugr.es/ai/) and enter your credentials
+* Search for "Mis cuentas UGR"
+* Now click on the "Google" tab and activate your account ("Activar tu cuenta de Google")
+* This will get you access to plenty of google services (e.g. 50 GB of storage in google drive). A lot of UGR colleagues use these services to collaborate (for instance, google docs), so it is highly recommended to incorporate them to your workflow.
+* **Note**: your credentials for UGR google services will be `yourUGRemailaccount@go.ugr.es` and your email password. You can log in to this account if you go to https://www.google.com as you would normally do with any google account.
+
+### **How do I set up an online meeting?** 
+* There are two options
+1. Simple option: Google Meet. Once you've logged in to your UGR-google account, you can create a video call in https://meet.google.com/
+2. A bit more convoluted option: Zoom.
+> gf
 
 ## Infrastructure
 ### **How do I get an office?** 
