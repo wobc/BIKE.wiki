@@ -26,11 +26,11 @@ Welcome to the not-a-lab wiki!
 There are two options
 1. Simple option: Google Meet. Once you've logged in to your UGR-google account, you can create a video call in https://meet.google.com/
 2. *A bit* more convoluted option: Zoom.
-* Go to [Oficina Virtual](https://oficinavirtual.ugr.es) and enter your credentials
-* Look for "SALVE UGR"
-* Now you can either choose to start a meeting right away ("Lanzar videoconferencia SALVE UGR ON THE FLY") or to schedule a meeting for a later moment ("Reservar videoconferencia SALVE UGR PERSONAL")
-* If you select the on the fly option, a meeting will be created ad you will get an email with the details (link and password)
-* In the alternative option, you will have to enter the details of the booking (date, event, etc.). You will eventually find a step where you have to choose a "room". Most of them are basically the same, so just choose whatever name you like the most :)
+  * Go to [Oficina Virtual](https://oficinavirtual.ugr.es) and enter your credentials
+  * Look for "SALVE UGR"
+  * Now you can either choose to start a meeting right away (`Lanzar videoconferencia SALVE UGR ON THE FLY`) or to schedule a meeting for a later moment (`Reservar videoconferencia SALVE UGR PERSONAL`)
+  * If you select the on the fly option, a meeting will be created ad you will get an email with the details (link and password)
+  * In the alternative option, you will have to enter the details of the booking (date, event, etc.). You will eventually find a step where you have to choose a "room". Most of them are basically the same, so just choose whatever name you like the most :)
 
 
 ## Infrastructure
