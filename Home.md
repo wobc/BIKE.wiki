@@ -1,5 +1,13 @@
 Welcome to the not-a-lab wiki!
 
+- [Bureaucracy](#bureaucracy)
+- [Infrastructure](#infrastructure)
+  * [**How do I get an office?**](#--how-do-i-get-an-office---)
+  * [**How can I book a CIMCYC meeting room/seminar/conference room?**](#--how-can-i-book-a-cimcyc-meeting-room-seminar-conference-room---)
+  * [**Are there any available spaces for casual meetings?**](#--are-there-any-available-spaces-for-casual-meetings---)
+- [Teaching](#teaching)
+
+
 
 ## Bureaucracy
 
