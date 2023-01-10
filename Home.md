@@ -1,7 +1,7 @@
 Welcome to the not-a-lab wiki!
 
 - [Bureaucracy](#bureaucracy)
-- [Online resources](#online resources)
+- [Online resources](#online-resources)
 - [Infrastructure](#infrastructure)
   * How do I get an office?
   * How can I book a CIMCYC meeting room/seminar/conference room?
