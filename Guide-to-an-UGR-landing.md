@@ -24,9 +24,9 @@
 ### **How do I set up an online meeting?** 
 There are two options:
 
-1. Simple option: Google Meet. Once you've logged in to your UGR-google account, you can create a video call in https://meet.google.com/
+1. _Simple option_: Google Meet. Once you've logged in to your UGR-google account, you can create a video call in https://meet.google.com/
 
-2. *A bit* more convoluted option: Zoom.
+2. _*A bit* more convoluted option_: Zoom.
   * Go to [Oficina Virtual](https://oficinavirtual.ugr.es) and enter your credentials
   * Look for "SALVE UGR"
   * Now you can either choose to start a meeting right away (`Lanzar videoconferencia SALVE UGR ON THE FLY`) or to schedule a meeting for a later moment (`Reservar videoconferencia SALVE UGR PERSONAL`)
