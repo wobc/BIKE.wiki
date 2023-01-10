@@ -22,8 +22,10 @@
 * **Note**: your credentials for UGR google services will be `yourUGRemailaccount@go.ugr.es` and your email password. You can log in to this account if you go to https://www.google.com as you would normally do with any google account.
 
 ### **How do I set up an online meeting?** 
-There are two options
+There are two options:
+
 1. Simple option: Google Meet. Once you've logged in to your UGR-google account, you can create a video call in https://meet.google.com/
+
 2. *A bit* more convoluted option: Zoom.
   * Go to [Oficina Virtual](https://oficinavirtual.ugr.es) and enter your credentials
   * Look for "SALVE UGR"
