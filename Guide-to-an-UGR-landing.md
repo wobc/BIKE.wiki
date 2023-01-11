@@ -48,3 +48,4 @@ There are two options:
 Yes. There is one dedicated room (#304) for small meetings (max. ~6 pp). It's almost always empty (for now...) and you can book it in SUCRE.
 
 ## Teaching
+### **Grupo Docente**
