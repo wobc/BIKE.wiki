@@ -8,6 +8,7 @@
   * How can I book a CIMCYC meeting room/seminar/conference room?
   * Are there any available spaces for casual meetings?
 - [Teaching](#teaching)
+- [Funding](#funding)
 
 
 
@@ -49,3 +50,5 @@ Yes. There is one dedicated room (#304) for small meetings (max. ~6 pp). It's al
 
 ## Teaching
 ### **Grupo Docente**
+
+## Funding
