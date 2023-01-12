@@ -38,7 +38,7 @@ There are two options:
   * In the alternative option, you will have to enter the details of the booking (date, event, etc.). You will eventually find a step where you have to choose a "room". Most of them are basically the same, so just choose whatever name you like the most :)
 
 ### **How do I sign up for the CIMCYC mailing list?**
-The CIMCYC mailing list (aka _infocimcyc_)is quite handy to hear about CIMCYC-related events, news, talks, etc. I highly recommend subscribing to it. To do so:
+The CIMCYC mailing list (aka the almighty _infocimcyc_) is quite handy to hear about CIMCYC-related events, news, talks, etc. I highly recommend subscribing to it. To do so:
 * send an email (from your UGR account) to: `majordomo@listas.ugr.es`
   * subject: leave it blank
   * message: `subscribe infocimcyc`
