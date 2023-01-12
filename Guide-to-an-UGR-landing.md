@@ -10,6 +10,7 @@
   * How can I book a CIMCYC meeting room/seminar/conference room?
   * Are there any available spaces for casual meetings?
 - [Teaching](#teaching)
+  * Grupo docente
 - [Funding](#funding)
   * Where can I read more about funding opportunities?
   * Spanish Ministry (aka "Proyectos nacionales)
@@ -68,5 +69,9 @@ Yes. There is one dedicated room (#304) for small meetings (max. ~6 pp). It's al
 
 ## Teaching
 ### **Grupo Docente**
+The "Grupo Docente" (i.e. _Teaching group_) is an initiative of some professors from the Faculty of Psychology that aims at enhancing the quality of our teaching. In practice, it consists of meeting once every one or two months to discuss important issues related to teaching. Sometimes these sessions are more practical in nature (e.g., _how can we deal with X situation in class, or what tools can I use to make my class more dynamic?_), and sometimes we discuss more theoretical aspects (e.g., _what is evidence-based teaching and how can we implement it?_).
+
+The sessions usually have a relaxed and pleasant tone, and also serve to get to know better other colleagues from other groups and departments of the Faculty, so it is a very positive experience. In general, I recommend joining whenever you can. To be kept in the loop about future meetings, send an email to `jlmegias@ugr.es` and/or `mrocio@ugr.es`.
+
 
 ## Funding
