@@ -3,8 +3,10 @@
 - [Online resources](#online-resources)
   * How do I get access to Google services?
   * How do I set up an online meeting?
+  * How do I sign up for the CIMCYC mailing list?
 - [Infrastructure](#infrastructure)
   * How do I get an office?
+  * Once I've been assigned an office, how do I access it?
   * How can I book a CIMCYC meeting room/seminar/conference room?
   * Are there any available spaces for casual meetings?
 - [Teaching](#teaching)
@@ -35,6 +37,11 @@ There are two options:
   * If you select the on the fly option, a meeting will be created ad you will get an email with the details (link and password)
   * In the alternative option, you will have to enter the details of the booking (date, event, etc.). You will eventually find a step where you have to choose a "room". Most of them are basically the same, so just choose whatever name you like the most :)
 
+### **How do I sign up for the CIMCYC mailing list?**
+The CIMCYC mailing list (aka _infocimcyc_)is quite handy to hear about CIMCYC-related events, news, talks, etc. I highly recommend subscribing to it. To do so:
+* send an email (from your UGR account) to: `majordomo@listas.ugr.es`
+  * subject: leave it blank
+  * message: `subscribe infocimcyc`
 
 ## Infrastructure
 ### **How do I get an office?** 
