@@ -43,7 +43,7 @@ The CIMCYC mailing list (aka the almighty _infocimcyc_) is quite handy to hear a
   * subject: leave it blank
   * message: `subscribe infocimcyc`
 
-Additionally, you can also contribute to infocimcyc by sending your email to `infocimcyc@listas.ugr.es`. Keep in mind that this will make your email reach **a lot** of people, so use this option with care. `infocimcyc` is in general a low-traffic service, so only send stuff when you really think it might be of interest for the CIMCYC community.
+Additionally, you can also contribute to infocimcyc by sending your email to `infocimcyc@listas.ugr.es`. Keep in mind that 1) this will make your email reach **a lot** of people, and 2) the list is not moderated, that is, your email will be automatically sent to everyone subscribed to infomcyc, so... use it with care! `infocimcyc` is in general a low-traffic service, so only send stuff when you really think it might be of interest for the CIMCYC community.
 
 ## Infrastructure
 ### **How do I get an office?** 
