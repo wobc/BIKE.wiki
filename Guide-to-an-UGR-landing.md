@@ -17,15 +17,15 @@
 ## Bureaucracy
 
 ## Online resources
-<!-- This assumes an account has been requested to CSIRC-->
-### **How do I get access to Google services?** 
+<!--Note to editors:  This assumes an account has been requested to CSIRC. Perhaps we should add info about that too-->
+- ### **How do I get access to Google services?** 
 * Go to the [Oficina Virtual](https://oficinavirtual.ugr.es/ai/) and enter your credentials
 * Search for "Mis cuentas UGR"
 * Now click on the "Google" tab and activate your account ("Activar tu cuenta de Google")
 * This will get you access to plenty of google services (e.g. 50 GB of storage in google drive). A lot of UGR colleagues use these services to collaborate (for instance, google docs), so it is highly recommended to incorporate them to your workflow.
 * **Note**: your credentials for UGR google services will be `yourUGRemailaccount@go.ugr.es` and your email password. You can log in to this account if you go to https://www.google.com as you would normally do with any google account.
 
-### **How do I set up an online meeting?** 
+- ### **How do I set up an online meeting?** 
 There are two options:
 
 1. **Simple option**: Google Meet. Once you've logged in to your UGR-google account, you can create a video call in https://meet.google.com/
@@ -37,7 +37,7 @@ There are two options:
   * If you select the on the fly option, a meeting will be created ad you will get an email with the details (link and password)
   * In the alternative option, you will have to enter the details of the booking (date, event, etc.). You will eventually find a step where you have to choose a "room". Most of them are basically the same, so just choose whatever name you like the most :)
 
-### **How do I sign up for the CIMCYC mailing list?**
+- ### **How do I sign up for the CIMCYC mailing list?**
 The CIMCYC mailing list (aka the almighty _infocimcyc_) is quite handy to hear about CIMCYC-related events, news, talks, etc. I highly recommend subscribing to it. To do so:
 * send an email (from your UGR account) to: `majordomo@listas.ugr.es`
   * subject: leave it blank
