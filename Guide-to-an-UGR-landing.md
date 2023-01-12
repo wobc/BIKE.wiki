@@ -11,9 +11,9 @@
   * Are there any available spaces for casual meetings?
 - [Teaching](#teaching)
 - [Funding](#funding)
- * Where can I read more about funding opportunities?
- * Spanish Ministry (aka "Proyectos nacionales)
- * Andalusian government (aka "Proyectos _de la Junta_")
+  * Where can I read more about funding opportunities?
+  * Spanish Ministry (aka "Proyectos nacionales)
+  * Andalusian government (aka "Proyectos _de la Junta_")
 
 
 ## Bureaucracy
