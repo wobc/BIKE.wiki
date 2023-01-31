@@ -21,6 +21,8 @@
 ### How do I become a member of the CIMCYC?
 You will find all the necessary information here: https://cimcyc.ugr.es/informacion/documentos/adscripcion. In short, you need to fill in the corresponding form and submit it together with all the necessary documents. The submission is done via that same site. You just need to upload all the documents with the browse button and then press send.
 
+You will also need proof of enrollment into a department (that you can get by emailing the head of the department) and support from two members of CIMCYC. You can find templates for that on the site above.
+
 ## Online resources
 <!--Note to editors:  This assumes an account has been requested to CSIRC. Perhaps we should add info about that too-->
 ### **How do I get access to Google services?** 
