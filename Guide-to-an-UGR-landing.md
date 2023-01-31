@@ -18,6 +18,8 @@
 
 
 ## Bureaucracy
+### How do I become a member of the CIMCYC?
+You will find all the necessary information here: https://cimcyc.ugr.es/informacion/documentos/adscripcion. In short, you need to fill in the corresponding form and submit it together with all the necessary documents. The submission is done via that same site. You just need to upload all the documents with the browse button and then press send.
 
 ## Online resources
 <!--Note to editors:  This assumes an account has been requested to CSIRC. Perhaps we should add info about that too-->
@@ -49,7 +51,8 @@ The CIMCYC mailing list (aka the almighty _infocimcyc_) is quite handy to hear a
 Additionally, you can also contribute to infocimcyc by sending your email to `infocimcyc@listas.ugr.es`. Keep in mind that 1) this will make your email reach **a lot** of people, and 2) the list is not moderated, that is, your email will be automatically sent to everyone subscribed to infomcyc, so... use it with care! `infocimcyc` is in general a low-traffic service, so only send stuff when you really think it might be of interest for the CIMCYC community.
 
 ## Infrastructure
-### **How do I get an office?** 
+### **How do I get an office?**
+
 ### **Once I've been assigned an office, how do I access it?**
 The lazy way is to ask the concierge for the key (i.e. card) to your office. Once it's been assigned to you, the concierge will see that you are allowed to take that key. This in principle can work indefinitely, but I highly recommend trying to get your own personal card so that you don't depend on the concierge. To do that:
 * Go to [Oficina Virtual](https://oficinavirtual.ugr.es) and enter your credentials
