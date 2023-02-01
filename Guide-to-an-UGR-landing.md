@@ -1,5 +1,6 @@
 
 - [Bureaucracy](#bureaucracy)
+  * How do I become a member of the CIMCYC?
 - [Online resources](#online-resources)
   * How do I get access to Google services?
   * How do I set up an online meeting?
