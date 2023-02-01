@@ -5,6 +5,7 @@
   * How do I get access to Google services?
   * How do I set up an online meeting?
   * How do I sign up for the CIMCYC mailing list?
+  * How do I access the UGR network (VPN)?
 - [Infrastructure](#infrastructure)
   * How do I get an office?
   * Once I've been assigned an office, how do I access it?
