@@ -43,6 +43,8 @@ _Si necesitan alguna otra información, no duden en pedirla. Muchas gracias de a
 ### **How do I get an institutional email?**
 The first step is to get access to the Oficina Virtual, so you might want to check the previous section. Once you have your credentials to the Oficina Virtual, log in at https://oficinavirtual.ugr.es/ and in the search field type "Correo". The option "Solicitud de cuenta de correo" will show up; click on it. In the new window, under "Cuentas personales", you will find a little green cross. Click on it and just follow the instructions. You will be asked to input a username and a password and to confirm the process your password for Oficina Virtual will be required.
 
+If you want to set up your mail client on Mac, make sure to set the IMAP server following the [instructions for Thunderbird](https://csirc.ugr.es/informacion/documentos/tutoriales/correo/thunderbird). You just need to input imap.ugr.es and smtp.ugr.es as incoming and outgoing servers respectively.
+
 <!--Note to editors:  This assumes an account has been requested to CSIRC. Perhaps we should add info about that too-->
 ### **How do I get access to Google services?** 
 * Go to the [Oficina Virtual](https://oficinavirtual.ugr.es/ai/) and enter your credentials
