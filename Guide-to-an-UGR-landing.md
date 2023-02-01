@@ -25,6 +25,25 @@ You will find all the necessary information here: https://cimcyc.ugr.es/informac
 You will also need proof of enrollment into a department (that you can get by emailing the head of the department) and support from two members of CIMCYC. You can find templates for that on the site above.
 
 ## Online resources
+### **How do I get access to the Oficina Virtual?** 
+You have to send an email to serviciopdi@ugr.es stating that you want to get access and providing your full name and your DNI/NIE/Passport. You can use the template below in Spanish.
+
+You will get an email with your credentials. Go to https://oficinavirtual.ugr.es/ and you will be required to change provided password and to enable two-factor identification.
+
+_Buenos días,_
+
+_Como parte de mi nuevo contrato con la UGR solicito acceso a la Oficina Virtual._
+
+_Nombre completo: William James; DNI: 01000100-X_
+
+_Si necesitan alguna otra información, no duden en pedirla. Muchas gracias de antemano, William._
+
+
+
+
+### **How do I get an institutional email?**
+The first step is to get access to the Officina Virtual, so you might want to check the previous section.
+
 <!--Note to editors:  This assumes an account has been requested to CSIRC. Perhaps we should add info about that too-->
 ### **How do I get access to Google services?** 
 * Go to the [Oficina Virtual](https://oficinavirtual.ugr.es/ai/) and enter your credentials
