@@ -37,6 +37,9 @@ The first step is to get access to the Oficina Virtual, so you might want to che
 
 If you want to set up your mail client on Mac, make sure to set the IMAP server following the [instructions for Thunderbird](https://csirc.ugr.es/informacion/documentos/tutoriales/correo/thunderbird). You just need to input imap.ugr.es and smtp.ugr.es as incoming and outgoing servers respectively.
 
+### **How do I access the UGR network (VPN)?**
+[Here](https://csirc.ugr.es/informacion/presentacion/tutoriales/vpn) you can find the official guide (in Spanish only). We should probably summarise the key points in English at some point. **Important note**: some resources will only work when connected to the UGR network (for instance, analysis servers), so we highly recommend setting up your VPN.
+
 <!--Note to editors:  This assumes an account has been requested to CSIRC. Perhaps we should add info about that too-->
 ### **How do I get access to Google services?** 
 * Go to the [Oficina Virtual](https://oficinavirtual.ugr.es/ai/) and enter your credentials
@@ -44,6 +47,15 @@ If you want to set up your mail client on Mac, make sure to set the IMAP server 
 * Now click on the "Google" tab and activate your account ("Activar tu cuenta de Google")
 * This will get you access to plenty of google services (e.g. 50 GB of storage in google drive). A lot of UGR colleagues use these services to collaborate (for instance, google docs), so it is highly recommended to incorporate them to your workflow.
 * **Note**: your credentials for UGR google services will be `yourUGRemailaccount@go.ugr.es` and your email password. You can log in to this account if you go to https://www.google.com as you would normally do with any google account.
+
+### **How do I get access to Microsoft Office services?** 
+The UGR has an agreement with Microsoft so all the full Office package is freely available for UGR personnel. To activate your license/account:
+* Go to the [Oficina Virtual](https://oficinavirtual.ugr.es/ai/) and enter your credentials
+* Search for "Office 365" and activate your account
+* **Note**: your credentials for UGR MS services will be `yourUGRemailaccount@ms.ugr.es`
+* Once you have activated you account, you can now go to `https://www.office.com/` and log in with your credentials
+* Then click on "Install Office", and install the file that will download.
+
 
 ### **How do I set up an online meeting?** 
 There are two options:
@@ -64,9 +76,6 @@ The CIMCYC mailing list (aka the almighty _infocimcyc_) is quite handy to hear a
   * message: `subscribe infocimcyc`
 
 Additionally, you can also contribute to infocimcyc by sending your email to `infocimcyc@listas.ugr.es`. Keep in mind that 1) this will make your email reach **a lot** of people, and 2) the list is not moderated, that is, your email will be automatically sent to everyone subscribed to infomcyc, so... use it with care! `infocimcyc` is in general a low-traffic service, so only send stuff when you really think it might be of interest for the CIMCYC community.
-
-### **How do I access the UGR network (VPN)?**
-[Here](https://csirc.ugr.es/informacion/presentacion/tutoriales/vpn) you can find the official guide (in Spanish only). We should probably summarise the key points in English at some point.
 
 ## Infrastructure
 ### **How do I get an office?**
