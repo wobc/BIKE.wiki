@@ -56,6 +56,8 @@ The UGR has an agreement with Microsoft so all the full Office package is freely
 * Once you have activated you account, you can now go to `https://www.office.com/` and log in with your credentials
 * Then click on "Install Office", and install the file that will download.
 
+A complete installation guide is available [here](https://csirc.ugr.es/informacion/servicios/office365#contenido0) (in Spanish).
+
 
 ### **How do I set up an online meeting?** 
 There are two options:
