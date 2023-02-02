@@ -1,4 +1,4 @@
-### Contents
+# Contents
 - [Bureaucracy](#bureaucracy)
 
 - [Online resources](#online-resources)
