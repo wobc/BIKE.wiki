@@ -1,22 +1,14 @@
 
 - [Bureaucracy](#bureaucracy)
-  * How do I become a member of the CIMCYC?
+
 - [Online resources](#online-resources)
-  * How do I get access to Google services?
-  * How do I set up an online meeting?
-  * How do I sign up for the CIMCYC mailing list?
-  * How do I access the UGR network (VPN)?
+
 - [Infrastructure](#infrastructure)
-  * How do I get an office?
-  * Once I've been assigned an office, how do I access it?
-  * How can I book a CIMCYC meeting room/seminar/conference room?
-  * Are there any available spaces for casual meetings?
+
 - [Teaching](#teaching)
-  * Grupo docente
+
 - [Funding](#funding)
-  * Where can I read more about funding opportunities?
-  * Spanish Ministry (aka "Proyectos nacionales)
-  * Andalusian government (aka "Proyectos _de la Junta_")
+ 
 
 
 ## Bureaucracy
