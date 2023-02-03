@@ -44,7 +44,7 @@ If you want to set up your mail client on Mac, make sure to set the IMAP server 
 ### **How do I get access to Google services?** 
 * Go to the [Oficina Virtual](https://oficinavirtual.ugr.es/ai/) and enter your credentials
 * Search for "Mis cuentas UGR"
-* Now click on the "Google" tab and activate your account ("Activar tu cuenta de Google")
+* Now click on the "Google" tab and activate your account ("Activar tu cuenta de Google"). You will be required to enter your institutional email credentials once.
 * This will get you access to plenty of google services (e.g. 50 GB of storage in google drive). A lot of UGR colleagues use these services to collaborate (for instance, google docs), so it is highly recommended to incorporate them to your workflow.
 * **Note**: your credentials for UGR google services will be `yourUGRemailaccount@go.ugr.es` and your email password. You can log in to this account if you go to https://www.google.com as you would normally do with any google account.
 
