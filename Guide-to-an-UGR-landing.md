@@ -105,5 +105,13 @@ The "Grupo Docente" (i.e. _Teaching group_) is an initiative of some professors 
 
 The sessions usually have a relaxed and pleasant tone, and also serve to get to know better other colleagues from other groups and departments of the Faculty, so it is a very positive experience. In general, I recommend joining whenever you can. To be kept in the loop about future meetings, send an email to `jlmegias@ugr.es` and/or `mrocio@ugr.es`.
 
+### **Bachelor theses / Trabajo fin de grado (TFG)**
+If you are supervising a Bachelor student for their thesis, you will probably find most of the info you need [here](https://grados.ugr.es/psicologia/pages/infoacademica/tfg/normativatfg_psicologia/!) (only in Spanish for now). Here is a useful summary of the distribution of the workload for students:
+
+| Fase 1 (methods seminar) | Fase 2 (lit review) | Fase 2 (data collection and analysis) | Fase 3 (writing) |
+| ------------- | ------------- | ------------- | ------------- |
+| 20 hours  | 40 hours  | 30 hours  | 59 hours  |
+
+The rest of the phases involve the submission and presentation of the work. Keep in mind that, as a supervisor, you will need to submit your report 13 days before the oral presentation (for the convocatoria ordinaria y extraordinaria) or 8 days before the defence (for the convocatoria especial). You can find out more about the different "convocatorias" in the link above under "Modalidades de TFG". Someone would need to add a summary in English here.
 
 ## Funding
