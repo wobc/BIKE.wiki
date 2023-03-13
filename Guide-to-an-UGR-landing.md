@@ -112,6 +112,6 @@ If you are supervising a Bachelor student for their thesis, you will probably fi
 | ------------- | ------------- | ------------- | ------------- |
 | 20 hours  | 40 hours  | 30 hours  | 59 hours  |
 
-The rest of the phases involve the submission and presentation of the work. Keep in mind that, as a supervisor, you will need to submit your report 13 days before the oral presentation (for the convocatoria ordinaria y extraordinaria) or 8 days before the defence (for the convocatoria especial). You can find out more about the different "convocatorias" in the link above under "Modalidades de TFG". Someone would need to add a summary in English here.
+The rest of the phases involve the submission and presentation of the work. Keep in mind that, as a supervisor, you will need to submit your [report](https://grados.ugr.es/psicologia/pages/infoacademica/tfg/Cuaderno_evaluacion_tutores/%21/) (also only in Spanish) 13 days before the oral presentation (for the convocatoria ordinaria y extraordinaria) or 8 days before the defence (for the convocatoria especial). You can find out more about the different "convocatorias" in the link above under "Modalidades de TFG". Someone would need to add a summary in English here.
 
 ## Funding
