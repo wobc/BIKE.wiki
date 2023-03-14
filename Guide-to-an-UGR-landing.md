@@ -112,8 +112,24 @@ If you are supervising a Bachelor student for their thesis, you will probably fi
 | ------------- | ------------- | ------------- | ------------- |
 | 20 hours  | 40 hours  | 30 hours  | 59 hours  |
 
-Fase 1 is completed by the student autonomously in a series of recurrent seminars taking place every week. The specific day is dependent on the type of TFG chosen and is available in the corresponding TFG offer document (usually [here](https://grados.ugr.es/psicologia/pages/infoacademica/trabajo-fin-de-grado). Fase 2 and 3 are the ones that will require direct supervision from you. The rest of the phases involve the submission and presentation of the work. Keep in mind that, as a supervisor, you will need to submit your [report](https://grados.ugr.es/psicologia/pages/infoacademica/tfg/Cuaderno_evaluacion_tutores/%21/) (also only in Spanish) 13 days before the oral presentation (for the convocatoria ordinaria y extraordinaria) or 8 days before the defence (for the convocatoria especial). You can find out more about the different "convocatorias" in the link above under "Modalidades de TFG". Someone would need to add a summary in English here.
+Fase 1 is completed by the student autonomously in a series of recurrent seminars taking place every week. The specific day is dependent on the type of TFG chosen and is available in the corresponding TFG offer document (usually [here](https://grados.ugr.es/psicologia/pages/infoacademica/trabajo-fin-de-grado). Fase 2 and 3 are the ones that will require direct supervision from you. The rest of the phases involve the submission and presentation of the work. Keep in mind that, as a supervisor, you will need to submit your [report](https://grados.ugr.es/psicologia/pages/infoacademica/tfg/Cuaderno_evaluacion_tutores/%21/) (also only in Spanish) 13 days before the oral presentation (for the convocatoria ordinaria y extraordinaria) or 8 days before the defence (for the convocatoria especial). You can find out more about the different "convocatorias" in the link above under "Modalidades de TFG". Someone would need to add a summary in English here. In 2023, the deadline for the defence is 23rd June and 4th July (for ordinary and extraordinary, respectively).
 
-In 2023, the deadline for the defence is 23rd June and 4th July (for ordinary and extraordinary, respectively).
+In [this](https://grados.ugr.es/psicologia/pages/infoacademica/tfg/normativatfg_psicologia/!) document you can find the deliverables to be evaluated for each of the modalities. This is probably helpful to discuss with the students at the beginning to establish concrete goals.
+
+#### Systematic review (automated translation)
+The ability to develop a bibliographic investigation to answer a specific research question depends on five fundamental aspects: 
+
+1) translating the stated objective into an effective search scheme (keyword-based or PICOS or other equivalent structure, in the case of systematic reviews); 
+
+2) developing a search equation that fits the key terms identified; 
+
+3) applying the search equation in the relevant databases; 
+
+4) selecting the studies that meet the inclusion and exclusion criteria; 
+
+5) extracting from each study those variables that will allow unified conclusions to be reached; 
+
+6) synthesizing the evidence and formulate conclusions that respond to the research question and, therefore, to the objective of the study.
+
 
 ## Funding
