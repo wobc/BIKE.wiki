@@ -105,6 +105,9 @@ The "Grupo Docente" (i.e. _Teaching group_) is an initiative of some professors 
 
 The sessions usually have a relaxed and pleasant tone, and also serve to get to know better other colleagues from other groups and departments of the Faculty, so it is a very positive experience. In general, I recommend joining whenever you can. To be kept in the loop about future meetings, send an email to `jlmegias@ugr.es` and/or `mrocio@ugr.es`.
 
+### **Credits to hours (and back)**
+One "crédito de docencia" corresponds to 10 teaching hours.
+
 ### **Bachelor theses / Trabajo fin de grado (TFG)**
 If you are supervising a Bachelor student for their thesis, you will probably find most of the info you need [here](https://grados.ugr.es/psicologia/pages/infoacademica/tfg/normativatfg_psicologia/!) (only in Spanish for now). Here is a useful summary of the distribution of the workload for students:
 
