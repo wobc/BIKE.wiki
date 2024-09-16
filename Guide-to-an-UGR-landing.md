@@ -42,15 +42,20 @@ The first step is to get access to the Oficina Virtual, so you might want to che
 If you want to set up your mail client on Mac, make sure to set the IMAP server following the [instructions for Thunderbird](https://csirc.ugr.es/informacion/documentos/tutoriales/correo/thunderbird). You just need to input imap.ugr.es and smtp.ugr.es as incoming and outgoing servers respectively.
 
 ### **How do I access the UGR network (VPN)?**
-[Here](https://csirc.ugr.es/informacion/presentacion/tutoriales/vpn) you can find the official guide (in Spanish only). We should probably summarise the key points in English at some point. **Important note**: some resources will only work when connected to the UGR network (for instance, analysis servers), so we highly recommend setting up your VPN.
 
+[Here](https://csirc.ugr.es/informacion/presentacion/tutoriales/vpn) you can find the official guide (in Spanish only). We should probably summarise the key points in English at some point.
+
+> ⚠️ **Important**: some resources will only work when connected to the UGR network (for instance, analysis servers), so we highly recommend setting up your VPN.
+
+###
 <!--Note to editors:  This assumes an account has been requested to CSIRC. Perhaps we should add info about that too-->
+
 ### **How do I get access to Google services?** 
 * Go to the [Oficina Virtual](https://oficinavirtual.ugr.es/ai/) and enter your credentials
 * Search for "Mis cuentas UGR"
 * Now click on the "Google" tab and activate your account ("Activar tu cuenta de Google"). You will be required to enter your institutional email credentials once.
 * This will get you access to plenty of google services (e.g. 50 GB of storage in google drive). A lot of UGR colleagues use these services to collaborate (for instance, google docs), so it is highly recommended to incorporate them to your workflow.
-* **Note**: your credentials for UGR google services will be `yourUGRemailaccount@go.ugr.es` and your email password. You can log in to this account if you go to https://www.google.com as you would normally do with any google account.
+>**Note**: your credentials for UGR google services will be `yourUGRemailaccount@go.ugr.es` and your email password. You can log in to this account if you go to https://www.google.com as you would normally do with any google account.
 
 ### **How do I get access to Microsoft Office services?** 
 The UGR has an agreement with Microsoft so all the full Office package is freely available for UGR personnel. To activate your license/account:
@@ -68,6 +73,8 @@ There are two options:
 
 1. **Simple option**: Google Meet. Once you've logged in to your UGR-google account, you can create a video call in https://meet.google.com/
 
+> We highly recommend creating Google Meet links with your go.ugr account, since these will be unlimited meetings (unlike personal gmail accounts that are limited to 1-hour meetings)
+
 2. **_A bit_ more convoluted option**: Zoom.
   * Go to [Oficina Virtual](https://oficinavirtual.ugr.es) and enter your credentials
   * Look for "SALVE UGR"
@@ -84,7 +91,47 @@ The CIMCYC mailing list (aka the almighty _infocimcyc_) is quite handy to hear a
 Additionally, you can also contribute to infocimcyc by sending your email to `infocimcyc@listas.ugr.es`. Keep in mind that 1) this will make your email reach **a lot** of people, and 2) the list is not moderated, that is, your email will be automatically sent to everyone subscribed to infomcyc, so... use it with care! `infocimcyc` is in general a low-traffic service, so only send stuff when you really think it might be of interest for the CIMCYC community.
 
 ## Infrastructure
+### How do I book a space in the lab?
+
+This will depend on the lab.
+
+- Memory & Language lab.
+- Neurociencia Cognitiva
+- Human brain and cognition.
+
+### How do I recruit participants?
+
+At the  CIMCYC, participant recruitment for studies is done through the SONA system (https://ugr-cimcyc.sona-systems.com/). This guide provides an overview of the process and options available for recruiting participants.
+
+1. Account Access:
+    - **Permanent Researchers:** Accounts are automatically created.
+    - **Temporary Researchers:** Supervisors need to request an account. Please contact your supervisor to initiate this process.
+2. Compensation Methods: Participants can be compensated through `puntos` or  monetary rewards. You should decide in advance which kind of compensation you want for your study because you will have to indicate it in SONA.
+    - **`Puntos` System.**
+        - `Puntos` is one of the ways with which you can compensate participation.
+        - Each `punto` can be used by students to boost their final grade in certain courses by 0.1. They can earn as many of them as they want but they can only boost their final grade up to a maximum of 0.5 per course.
+        - Participants will earn one `punto` for their participation in 45 minute bins. IMPORTANT: participants will be credited one `punto` as soon as they enter any 45 minute bin. For instance, if they participate for:
+            - 10 minutes, they get  one `punto`.
+            - 44 minutes, they get one `punto`.
+            - 46 minutes, they get two `puntos`.
+    - **Monetary compensation.**  Monetary compensation will then be managed manually (i.e., additional paperwork). <ADD DETAILS HERE>
+    - **Mixed Compensation** (`Puntos` and Money). If some participants will receveive `puntos`and others a monetary compensation, select the “Puntos” as an option when creating the study. Then, for can assign 0 credits to individual participants and handle the monetary compensation manually.
+3. Study Types:
+    - **Online External Studies:** Participants are redirected via a link (e.g., Pavlovia).
+    - **Online Internal Studies:** Suitable for short surveys (e.g., fMRI screening).
+4. Participant Eligibility
+    - **Psychology Students:** Eligible for points (credits) compensation.
+    - **Non-Psychology Students:** Can be recruited with monetary compensation.
+5. Study Settings in SONA.
+    - **Ethics Approval:** Set approve as `yes` if you have obtained ethics clearance.
+    - **Study Visibility:** Set active study as `yes` to make the study visible to students.
+    - **Pre-Screening Requirements:** Customize requirements as needed (e.g., mother tongue).
+    - **Participant Filters:** Use custom filters to include or exclude participants based on their study participation history.
+    - **Study Passwords:** Option to create passwords for additional verification before participant sign-up (e.g., confirming fMRI screening eligibility).
+    - **Manual Participant Addition:** Use participant IDs to manually add participants who cannot sign up through the usual process.
+
 ### **How do I get an office?**
+Once you’ve signed your contract, your PI will need to ask for access to an office of the CIMCYC. If you're a PI, you should have been assigned an office by the beginning of your contract.
 
 ### **Once I've been assigned an office, how do I access it?**
 The lazy way is to ask the concierge for the key (i.e. card) to your office. Once it's been assigned to you, the concierge will see that you are allowed to take that key. This in principle can work indefinitely, but I highly recommend trying to get your own personal card so that you don't depend on the concierge. To do that:
@@ -99,7 +146,7 @@ The lazy way is to ask the concierge for the key (i.e. card) to your office. Onc
 * Click on "Solicitar y ver mis reservas"
 * Now, you can select the room(s) (most of them are listed under the "Espacios UGR" menu)
 * Then, click on the desired day in the calendar and enter the details of your booking. Make sure to check availability ("comprobar disponibilidad"). This is mandatory to submit the request. Once you do so, the request option ("Enviar reserva") will be made visible and you will be able to submit the request.
-* **Important**: submitting the request does not mean your booking is accepted. The CIMCYC administrator will go over your request and you will receive an email once it has been approved (usually, the same day). Most of the times, requests are accepted, but it's always a good idea to wait for the actual approval...
+>**Important**: submitting the request does not mean your booking is accepted. The CIMCYC administrator will go over your request and you will receive an email once it has been approved (usually, the same day). Most of the times, requests are accepted, but it's always a good idea to wait for the actual approval...
 ### **Are there any available spaces for casual meetings?**
 Yes. There is one dedicated room (#304) for small meetings (max. ~6 pp). It's almost always empty (for now...) and you can book it in SUCRE.
 
@@ -110,7 +157,7 @@ The "Grupo Docente" (i.e. _Teaching group_) is an initiative of some professors 
 The sessions usually have a relaxed and pleasant tone, and also serve to get to know better other colleagues from other groups and departments of the Faculty, so it is a very positive experience. In general, I recommend joining whenever you can. To be kept in the loop about future meetings, send an email to `jlmegias@ugr.es` and/or `mrocio@ugr.es`.
 
 ### **Credits to hours (and back)**
-One "crédito de docencia" corresponds to 10 teaching hours.
+The story that gets passed around is that one "crédito de docencia" (sometimes called ECTS) corresponds roughly to 10 teaching hours. We are unsure about the accuracy of this claim.
 
 ### **Bachelor theses / Trabajo fin de grado (TFG)**
 If you are supervising a Bachelor student for their thesis, you will probably find most of the info you need [here](https://grados.ugr.es/psicologia/pages/infoacademica/tfg/normativatfg_psicologia/!) (only in Spanish for now). Here is a useful summary of the distribution of the workload for students:
@@ -140,3 +187,4 @@ The ability to develop a bibliographic investigation to answer a specific resear
 
 
 ## Funding
+
