@@ -1,6 +1,6 @@
 # Welcome to the Bikelab Wikis!
 
-We're excited to have you here! This space serves as a collection of resources, guides, and documentation related to the Bikelab project.
+We're excited to have you here! This space serves as a collection of resources, guides, and documentation related to the Bikelab.
 
 You'll find a comprehensive list of available wikis in the sidebar, covering various topics and key information. 
 
