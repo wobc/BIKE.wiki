@@ -17,6 +17,10 @@ You will find all the necessary information here: https://cimcyc.ugr.es/informac
 
 You will also need proof of enrollment into a department (that you can get by emailing the head of the department) and support from two members of CIMCYC. You can find templates for that on the site above.
 
+### How do I get a credit card for my project?
+
+Go to Oficina Virtual > Tarjeta de Crédito Universitaria. In “Centro de gasto” you have to input the centro de gasto of your project (also known as “Orgánica”). In “Descripción” you have to input the title of your project (shown in the project info tab under “Convocatoria”) and it will get autocompleted with a code and your name. Click on “Guardar” and wait.
+
 ## Online resources
 ### **How do I get access to the Oficina Virtual?** 
 You have to send an email to serviciopdi@ugr.es stating that you want to get access and providing your full name and your DNI/NIE/Passport. You can use the template below in Spanish.
