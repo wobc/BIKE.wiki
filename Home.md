@@ -1,7 +1,9 @@
-Welcome to the not-a-lab wiki!
+Welcome to the bikelab wikis!
 
-# Resources
+Please, find a list of all the available wikis in the sidebar.
 
-### [- Guide to an UGR landing](https://github.com/wobc/not-a-lab/wiki/Guide-to-an-UGR-landing)
+If you're new, you might want to take a look at this one first: 
 
-### [- Work in progress](https://github.com/wobc/bikelab/wiki/Work-in-progress)
+ [Guide to an UGR landing](https://github.com/wobc/not-a-lab/wiki/Guide-to-an-UGR-landing)
+
+
