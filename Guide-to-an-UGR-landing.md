@@ -188,3 +188,83 @@ The ability to develop a bibliographic investigation to answer a specific resear
 
 ## Funding
 
+### Departmental travel grants
+
+The Department provides travel grants for conferences. There are two calls every year depending on the date of the conferences:
+
+1st Call: For congresses to be held between January 1 - June 30 (application until March 31).
+2nd Call: For congresses taking place between July 1 - December 31 (application until September 30).
+
+### Research initiation grants (for MSc students)
+The scholarships will have a minimum total endowment of €500 and a maximum of €1,500, which will be distributed as follows:
+- A first payment of 500 € to be received after the formalization of the scholarship.
+- A second payment of 1,000 € upon presentation of proof of enrollment in a doctoral program at the University of Granada, no later than December 31, 2024.
+
+[More info](https://investigacion.ugr.es/plan-propio/informacion/programas/p5-b) (in Spanish) 
+
+**Deadlines**: between October 7 and October 31, 2024, with resolution between December-January 2025.
+
+<details>
+  <summary>Requirements for applicants</summary>
+  
+  - Students enrolled in an official master's degree program at the University of Granada (enrolled in the 2024/2025 academic year) may apply for these scholarships.
+    No scholarship will be awarded to candidates with an average grade below the grade established in the FPU 2023 call for applications (column "Grade").
+  - The direction of the research work must be in charge of a doctor linked to the University of Granada and attached to a department or research institute with teaching in the master's degree that the applicant is studying.
+  - The director must have a current CNEAI research section, or equivalent (in those cases in which, due to his/her academic situation, the director of the work has not been able to apply for research sections, he/she must prove equivalent merits before the Research Committee).
+  - The same professor can only support one grant application in this type of program.
+
+</details>
+
+### PhD grants
+
+- FPU (National)
+- FPU (UGR)
+  - More info (in Spanish): https://investigacion.ugr.es/plan-propio/informacion/programas/p6
+  - Requirements for applicants
+    - To have submitted an application to the call for FPU Grants 2023 with affiliation to the University of Granada, to have passed the 1st phase and to have been evaluated in the 2nd phase, and to meet the requirements demanded in the corresponding call. The non-admission or evaluation of the application by the corresponding organism will be a reason for exclusion from this program.
+    - The director of the FPU grant application must be the same as the director of the application to this program
+- FPI
+- Caixa
+  - Deadlines are usually in January/February. There are two types of grants:
+
+  <details>
+    <summary>Requirements for applicants</summary>
+
+    - Incoming (you haven’t been in Spain before and want to come)
+        - **Experience**: candidates must not have carried out more than four years of research activity before the closing date of the call.
+        - **Studies pursued**: at the time of recruitment,
+        candidates must have completed the studies that allow them to enrol in
+        an official PhD programme in Spain/Portugal. The verification of the
+        required level of studies will be carried out by the host university
+        when the admission procedure begins.
+            
+        Candidates must not have been enrolled in a doctoral programme prior to the start of the fellowship.
+            
+        - **Mobility**: candidates must not have resided or
+        carried out their main activity (work, studies, etc.) in Spain/Portugal
+        for more than twelve months in the three years immediately preceding the closing date of the call.
+        - **Level of English**: candidates must accredit the required level of English by submitting one of the certificates specified in the [rules for participation](https://lacaixafoundation.org/documents/386490/810969/doctoral-inphinit-incoming-2024.pdf).
+    - Retaining (you are in Spain and want to stay here)
+        - **Experience**: candidates must not have carried out more than four years of research activity before the closing date of the call.
+        - **Studies pursued**: at the time of recruitment,
+        candidates must have completed the studies that allow them to enrol in
+        an official PhD programme in Spain/Portugal. The verification of the
+        required level of studies will be carried out by the host university
+        when the admission procedure begins.
+            
+        Candidates must not have been enrolled in a doctoral programme prior to the start of the fellowship.
+            
+        - **Mobility**: candidates must have resided or
+        carried out their main activity (work, studies, etc.) in Spain/Portugal
+        for more than twelve months in the three years immediately preceding the closing date of the call.
+            
+            In addition, candidates who are awarded the fellowship must complete their doctoral studies at a university other than the university where they completed their undergraduate studies.
+            
+        - **Level of English**: candidates must accredit the required level of English by submitting one of the certificates specified in the [rules for participation](https://lacaixafoundation.org/documents/386490/810981/doctoral-inphinit-retaining-2024.pdf).
+
+  </details>
+
+
+- Fulbright
+  - [More info](https://fulbright.es/programas-y-becas/convocatorias/investigacion-predoctoral/2024-2025/1861/)
+
