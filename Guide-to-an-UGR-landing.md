@@ -21,6 +21,15 @@ You will also need proof of enrollment into a department (that you can get by em
 
 Go to Oficina Virtual > Tarjeta de Crédito Universitaria. In “Centro de gasto” you have to input the centro de gasto of your project (also known as “Orgánica”). In “Descripción” you have to input the title of your project (shown in the project info tab under “Convocatoria”) and it will get autocompleted with a code and your name. Click on “Guardar” and wait.
 
+>🗒️ **What about monthly limits in the money you can spend with your credit card?**
+There seems to be a limit of €3,000 per month. However, this is not a hard limit, as you can request an extension of the available balance on a one-time basis. The following is an excerpt from an email from the financial department (automatically translated from an email in Spanish):
+"Everything depends on Caja Rural (the bank providing the card) and the dates of the payments, since they close invoicing on the 22nd or 23rd of each month approximately. For instance:
+>- Payments made *until September 23* or so will be recovered in the available balance of *October*.
+>- Payments made *after the 23rd* will be added to the card's available balance in *November*. So if you make a payment of €100 on the 24th of September, your available balance in October would be €2,900.”
+>
+>There is nothing we can do against that because that is the way Caja Rural operates.
+If at some point you need to make payments of more than 3,000 € you can request an extension of the available balance on a one-time basis."
+
 ### Processing of conference expenses
 
 The procedures differ for registration and travel.
