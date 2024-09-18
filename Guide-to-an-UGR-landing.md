@@ -21,7 +21,8 @@ You will also need proof of enrollment into a department (that you can get by em
 
 Go to Oficina Virtual > Tarjeta de Crédito Universitaria. In “Centro de gasto” you have to input the centro de gasto of your project (also known as “Orgánica”). In “Descripción” you have to input the title of your project (shown in the project info tab under “Convocatoria”) and it will get autocompleted with a code and your name. Click on “Guardar” and wait.
 
->🗒️ **What about monthly limits in the money you can spend with your credit card?**
+> [!IMPORTANT]
+> **What about monthly limits in the money you can spend with your credit card?**
 There seems to be a limit of €3,000 per month. However, this is not a hard limit, as you can request an extension of the available balance on a one-time basis. The following is an excerpt from an email from the financial department (automatically translated from an email in Spanish):
 "Everything depends on Caja Rural (the bank providing the card) and the dates of the payments, since they close invoicing on the 22nd or 23rd of each month approximately. For instance:
 >- Payments made *until September 23* or so will be recovered in the available balance of *October*.
@@ -80,7 +81,8 @@ If you want to set up your mail client on Mac, make sure to set the IMAP server 
 
 [Here](https://csirc.ugr.es/informacion/presentacion/tutoriales/vpn) you can find the official guide (in Spanish only). We should probably summarise the key points in English at some point.
 
-> ⚠️ **Important**: some resources will only work when connected to the UGR network (for instance, analysis servers), so we highly recommend setting up your VPN.
+> [!IMPORTANT]
+> Some resources will only work when connected to the UGR network (for instance, analysis servers), so we highly recommend setting up your VPN.
 
 ###
 <!--Note to editors:  This assumes an account has been requested to CSIRC. Perhaps we should add info about that too-->
@@ -90,7 +92,9 @@ If you want to set up your mail client on Mac, make sure to set the IMAP server 
 * Search for "Mis cuentas UGR"
 * Now click on the "Google" tab and activate your account ("Activar tu cuenta de Google"). You will be required to enter your institutional email credentials once.
 * This will get you access to plenty of google services (e.g. 50 GB of storage in google drive). A lot of UGR colleagues use these services to collaborate (for instance, google docs), so it is highly recommended to incorporate them to your workflow.
->**Note**: your credentials for UGR google services will be `yourUGRemailaccount@go.ugr.es` and your email password. You can log in to this account if you go to https://www.google.com as you would normally do with any google account.
+
+> [!NOTE]
+> Your credentials for UGR google services will be `yourUGRemailaccount@go.ugr.es` and your email password. You can log in to this account if you go to https://www.google.com as you would normally do with any google account.
 
 ### **How do I get access to Microsoft Office services?** 
 The UGR has an agreement with Microsoft so all the full Office package is freely available for UGR personnel. To activate your license/account:
@@ -145,12 +149,16 @@ At the  CIMCYC, participant recruitment for studies is done through the SONA sys
     - **`Puntos` System.**
         - `Puntos` is one of the ways with which you can compensate participation.
         - Each `punto` can be used by students to boost their final grade in certain courses by 0.1. They can earn as many of them as they want but they can only boost their final grade up to a maximum of 0.5 per course.
-        - Participants will earn one `punto` for their participation in 45 minute bins. IMPORTANT: participants will be credited one `punto` as soon as they enter any 45 minute bin. For instance, if they participate for:
-            - 10 minutes, they get  one `punto`.
-            - 44 minutes, they get one `punto`.
-            - 46 minutes, they get two `puntos`.
+        - Participants will earn one `punto` for their participation in 45 minute bins
     - **Monetary compensation.**  Monetary compensation will then be managed manually (i.e., additional paperwork). <ADD DETAILS HERE>
     - **Mixed Compensation** (`Puntos` and Money). If some participants will receveive `puntos`and others a monetary compensation, select the “Puntos” as an option when creating the study. Then, for can assign 0 credits to individual participants and handle the monetary compensation manually.
+
+> [!IMPORTANT]
+> Participants will be credited one `punto` as soon as they enter any 45 minute bin. For instance, if they participate for:
+> - 10 minutes, they get  one `punto`.
+> - 44 minutes, they get one `punto`.
+> - 46 minutes, they get two `puntos`.
+
 3. Study Types:
     - **Online External Studies:** Participants are redirected via a link (e.g., Pavlovia).
     - **Online Internal Studies:** Suitable for short surveys (e.g., fMRI screening).
@@ -181,7 +189,9 @@ The lazy way is to ask the concierge for the key (i.e. card) to your office. Onc
 * Click on "Solicitar y ver mis reservas"
 * Now, you can select the room(s) (most of them are listed under the "Espacios UGR" menu)
 * Then, click on the desired day in the calendar and enter the details of your booking. Make sure to check availability ("comprobar disponibilidad"). This is mandatory to submit the request. Once you do so, the request option ("Enviar reserva") will be made visible and you will be able to submit the request.
->**Important**: submitting the request does not mean your booking is accepted. The CIMCYC administrator will go over your request and you will receive an email once it has been approved (usually, the same day). Most of the times, requests are accepted, but it's always a good idea to wait for the actual approval...
+
+> [!IMPORTANT]
+> Submitting the request does not mean your booking is accepted. The CIMCYC administrator will go over your request and you will receive an email once it has been approved (usually, the same day). Most of the times, requests are accepted, but it's always a good idea to wait for the actual approval...
 ### **Are there any available spaces for casual meetings?**
 Yes. There is one dedicated room (#304) for small meetings (max. ~6 pp). It's almost always empty (for now...) and you can book it in SUCRE.
 
