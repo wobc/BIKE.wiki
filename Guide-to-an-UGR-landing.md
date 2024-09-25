@@ -56,6 +56,27 @@ For this procedure, you must complete all the necessary documentation as if you 
 6. Invoices for accommodation (if you paid yourself, the invoice must be in your name, not UGR’s), train tickets, flight tickets, taxi receipts, bus tickets, etc. Photocopied receipts are not valid; originals are required.
 7. If you traveled by plane, submit your boarding passes. If you lose a boarding pass, you must provide a written explanation of the loss.
 
+### Visiting researchers
+The International Welcome Center has sent us this information in order to officially register the stays of international teaching staff. 
+This registration will integrate them into the research database and as a consequence they will be able to have their username and password and also apply for their TUI.
+
+Please announce your visitors before their arrival (welcome@ugr.es). Also for short stays (a few days/weeks).
+Just indicate the following data:
+
+- **Last Name, First Name, E-mail:**
+- **Passport/ID number:**
+- **from: day/month/year**
+- **to: day/month/year**
+- **Email (teacher) host:**
+- **Country of origin:**
+- **Organisation of origin:**
+- **Type of mobility:** _Teaching/Research_
+- **Grant or funding:**
+
+Or by asking them to fill in the [contact form](https://docs.google.com/forms/d/e/1FAIpQLSepNhflUEwy3DXB2AAUcsWfozAuHSbO-fkGQF5AJKoIAOlBvg/viewform), which can be found on the website www.internacional.ugr.es
+
+
+Translated with www.DeepL.com/Translator (free version)
 
 ## Online resources
 ### **How do I get access to the Oficina Virtual?** 
