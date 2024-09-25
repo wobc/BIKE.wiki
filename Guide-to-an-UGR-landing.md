@@ -33,6 +33,9 @@ If at some point you need to make payments of more than 3,000 € you can reques
 
 ### Processing of conference expenses
 
+> [!IMPORTANT]
+> To be able to process conference expenses you will need to do a **PERLICO** before the conference. See next point if you have no idea what PERLICO is.
+
 The procedures differ for registration and travel.
 
 #### Registration
@@ -76,7 +79,25 @@ Just indicate the following data:
 Or by asking them to fill in the [contact form](https://docs.google.com/forms/d/e/1FAIpQLSepNhflUEwy3DXB2AAUcsWfozAuHSbO-fkGQF5AJKoIAOlBvg/viewform), which can be found on the website www.internacional.ugr.es
 
 
-Translated with www.DeepL.com/Translator (free version)
+
+### What is PERLICO and how do I do it?
+
+[PELRICO](https://www.ugr.es/en/node/4548) allows the processing of Leave of Absence/Licenses and Service Commissions of less than one month's duration. It is really important you request it **BEFORE** your leave (e.g. conference).
+
+To do it, follow the next steps:
+- Go to [Oficina Virtual](https://oficinavirtual.ugr.es/ai/) and log in
+- Search for "Perlico PDI" and click on it
+- Select "Nueva solicitud" and then "Actividad de investigación" (unless you're travelling for a diffirent reason, e.g. thesis defense commission)
+- Pick whatever project is paying for your trip and click on "Continuar"
+- Select date and time of your travel and click on "Continuar"
+- When asked " Solicito que las dietas y/o desplazamiento sea abonado con cargo al presupuesto de la UGR", select **"Yes"** and then look for the appropriate Centro de Gasto. Then click on "Continuar".
+- Next, indicate the dates of the conference (not the travel dates).
+  - In "Tipo de Actividad", select "Congreso/Jornadas"
+  - In "Ciudad de Origen", select "Campus Granada"
+  - Select the country of the conference in "País de destino"
+  - Then indicate event name and location (e.g. Spanish Society for Experimental Psychology - Almería)
+  - In "Medio de locomoción", select the appropriate one (e.g. "Avión")
+
 
 ## Online resources
 ### **How do I get access to the Oficina Virtual?** 
@@ -133,6 +154,7 @@ There are two options:
 
 1. **Simple option**: Google Meet. Once you've logged in to your UGR-google account, you can create a video call in https://meet.google.com/
 
+>[!TIP]
 > We highly recommend creating Google Meet links with your go.ugr account, since these will be unlimited meetings (unlike personal gmail accounts that are limited to 1-hour meetings)
 
 2. **_A bit_ more convoluted option**: Zoom.
