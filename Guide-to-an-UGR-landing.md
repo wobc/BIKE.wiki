@@ -97,6 +97,7 @@ To do it, follow the next steps:
   - Select the country of the conference in "País de destino"
   - Then indicate event name and location (e.g. Spanish Society for Experimental Psychology - Almería)
   - In "Medio de locomoción", select the appropriate one (e.g. "Avión")
+- Click a few times on "Continue" until the option "Grabar" is available. This will save the request and send it to 1) the person responsible for the centro de gasto, and 2) the head of the department. Once they both accept it, the PERLICO will be authorized!
 
 
 ## Online resources
