@@ -42,7 +42,7 @@ The procedures differ for registration and travel.
 
 If you pay the registration fee (and later want to get reimbursed, you must bring the following documents to the secretary of the department:
 
-1. **Invoice** issued to the University of Granada (CIF ESQ1818002F).
+1. **Invoice** issued to the University of Granada (VAT/CIF (ES)Q1818002F). Once you receive your invoice make sure it is addressed to the university but that your name appears as well.
 2. The description should state something like: `registration of (your name) for the course/conference XXX.`
 3. Proof of payment (the charge on your account). You may pay with your personal card, as this is one of the few cases where project-related expenses can be reimbursed. Alternatively, you can use the University’s card, but you must notify the secretary and provide the payment receipt.
 4. **Proof or certificate of attendance**. Since registration is often paid well in advance, you can bring the invoice and payment receipt immediately, and the proof of attendance can be provided after the event.
@@ -51,7 +51,7 @@ If you pay the registration fee (and later want to get reimbursed, you must brin
 
 For this procedure, you must complete all the necessary documentation as if you were requesting a travel allowance, keeping in mind the following:
 
-1. If you cover all expenses with your personal card and handle hotel bookings and travel arrangements, **invoices should be in your name** (if you use the UGR card, they should be in the name of the University with its CIF).
+1. If you cover all expenses with your personal card and handle hotel bookings and travel arrangements, **invoices should be in your name** (if you use the UGR card, they should be in the name of the University with its CIF/VAT).
 2. If you use a travel agency and charge the expenses to the UGR card, you **do** need to use CÓMPRAME. You will need an agency quote with a detailed description of the itinerary and costs, including accommodation. The subsequent invoice will be made out to the UGR, and you will submit both the invoice and the payment proof to us.
 3. **Expense justification**: In the travel itinerary section, each leg of the journey must be listed on a separate line, specifying the date and time of departure from the origin and the date and time of arrival at the destination. For example, if traveling from Granada to Málaga and then flying to London, you would list each leg separately. Do the same for the return trip (e.g., London - Málaga and Málaga - Granada). If the traveler is external to UGR, they must complete the Travel Allowance form.
 4. Signed [Perlico](https://www.ugr.es/personal/pdi/perlico) form. 
