@@ -82,7 +82,7 @@ Or by asking them to fill in the [contact form](https://docs.google.com/forms/d/
 
 ### What is PERLICO and how do I do it?
 
-[PELRICO](https://www.ugr.es/en/node/4548) allows the processing of Leave of Absence/Licenses and Service Commissions of less than one month's duration. It is really important you request it **BEFORE** your leave (e.g. conference).
+[PERLICO](https://www.ugr.es/en/node/4548) allows the processing of Leave of Absence/Licenses and Service Commissions of less than one month's duration. It is really important you request it **BEFORE** your leave (e.g. conference).
 
 To do it, follow the next steps:
 - Go to [Oficina Virtual](https://oficinavirtual.ugr.es/ai/) and log in
