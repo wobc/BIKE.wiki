@@ -93,4 +93,6 @@ This tutorial is conducted on Ubuntu, but the process should be similar on other
 5. Stage, commit, and push all changes to GitHub. Check your repository's GitHub Pages section to confirm the publication status.
 6. Populate your book with content, and it should now be available at the GitHub Pages URL assigned to your repository.
 
-This guide should help you successfully create and publish a Quarto book using VS Code and GitHub.
+>[!TIP]
+> The best way to start populating your book is by using an existing one as reference. If you need a minimal example of a Quarto book, take a look at [this repository](https://github.com/gonzalezgarcia/methods_book).
+
