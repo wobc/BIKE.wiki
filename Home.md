@@ -10,7 +10,7 @@ You'll find a comprehensive list of available wikis in the sidebar, covering var
 
 >[!TIP]
 >**Want to contribute to the wiki?**  
-Check out our **[guide on how to edit wiki pages](https://github.com/wobc/not-a-lab/wiki/how-to)** for step-by-step instructions.
+Check out our **[guide on how to edit wiki pages](https://github.com/wobc/bikelab/wiki/How-to-contribute-to-the-wiki%3F)** for step-by-step instructions.
 
 
 
