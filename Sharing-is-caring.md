@@ -12,17 +12,20 @@ Quarto is designed to be versatile, supporting multiple environments beyond just
 Before you begin, ensure you have:
 
 - A GitHub account.
-- VS Code installed.
-- Quarto installed on your machine.
+- VS Code installed. Download [here](https://code.visualstudio.com/download)
+- Quarto installed on your machine. Download [here](https://quarto.org/docs/download/index.html)
 
-This tutorial is conducted on Ubuntu, but the process should be similar on other operating systems.
 
 ### Creating Your Quarto Book
 
-1. **Open VS Code** and press `Ctrl + P` to open the command palette.
+1. **Open VS Code** and press `cmd + shift + P` to open the command palette.
 2. Execute the **Quarto: Create Project** command and select **Book Project**. You will be prompted to select a parent directory and name your book project directory.
     
-    More information on creating a Quarto book can be found in the [official Quarto documentation](https://quarto.org/docs/books/).
+    More information on creating a Quarto book can be found in the [official Quarto documentation](https://quarto.org/docs/books/). 
+  
+>[!TIP]
+> The best way to start populating your book is by using an existing one as reference. If you need a minimal example of a Quarto book, take a look at [this repository](https://github.com/gonzalezgarcia/methods_book).
+
     
 
 ### Setting Up GitHub
@@ -93,6 +96,5 @@ This tutorial is conducted on Ubuntu, but the process should be similar on other
 5. Stage, commit, and push all changes to GitHub. Check your repository's GitHub Pages section to confirm the publication status.
 6. Populate your book with content, and it should now be available at the GitHub Pages URL assigned to your repository.
 
->[!TIP]
-> The best way to start populating your book is by using an existing one as reference. If you need a minimal example of a Quarto book, take a look at [this repository](https://github.com/gonzalezgarcia/methods_book).
+
 
