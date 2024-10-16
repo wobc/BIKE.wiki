@@ -89,9 +89,9 @@ To do it, follow the next steps:
 - Search for "Perlico PDI" and click on it
 - Select "Nueva solicitud" and then "Actividad de investigación" (unless you're travelling for a diffirent reason, e.g. thesis defense commission)
 - Pick whatever project is paying for your trip and click on "Continuar"
-- Select date and time of your travel and click on "Continuar"
+- Select date and time of your travel and click on "Continuar". It's important to put here the **travel** dates and **not the dates of the conference** (if these are different). If you're travelling from 1 day before until 1 day after the conference, you would not get reimbursed if you choose the wrong dates here. Note however, it should be within ± 1 day of the conference dates (there might be exceptions for specific flight connections).
 - When asked " Solicito que las dietas y/o desplazamiento sea abonado con cargo al presupuesto de la UGR", select **"Yes"** and then look for the appropriate Centro de Gasto. Then click on "Continuar".
-- Next, indicate the dates of the conference (not the travel dates).
+- Next, indicate the dates of the conference (**not the travel dates**). By default there are the travel dates. Make sure to change it.
   - In "Tipo de Actividad", select "Congreso/Jornadas"
   - In "Ciudad de Origen", select "Campus Granada"
   - Select the country of the conference in "País de destino"
