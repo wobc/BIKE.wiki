@@ -13,9 +13,9 @@
 
 ## Bureaucracy
 ### How do I become a member of the CIMCYC?
-You will find all the necessary information here: https://cimcyc.ugr.es/informacion/documentos/adscripcion. In short, you need to fill in the corresponding form and submit it together with all the necessary documents. The submission is done via that same site. You just need to upload all the documents with the browse button and then press send.
+You will find all the necessary information here: https://cimcyc.ugr.es/informacion/documentos/adscripcion. In short, you need to fill in the corresponding form and submit it together with all the necessary documents (on the above website, you find templates for all required documents). The submission is done via that same site. You just need to upload all the documents with the browse button and then press send.
 
-You will also need proof of enrollment into a department (that you can get by emailing the head of the department) and support from two members of CIMCYC. You can find templates for that on the site above.
+You will also need proof of enrollment into a department (that you can get by emailing the head of the department => sent them a template and fill in all information that you've already got, to make it easier for them), support from two members of the CIMCYC (also via a template) and a certificate showing that you're member of a research group at the CIMCYC. To get this certificate, you need to first create an account here: https://sica2.cica.es/ Once your account is confirmed, you can download the certificate. 
 
 ### How do I get a credit card for my project?
 
