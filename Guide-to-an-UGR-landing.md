@@ -40,7 +40,7 @@ The procedures differ for registration and travel.
 
 #### Registration
 
-If you pay the registration fee (and later want to get reimbursed, you must bring the following documents to the secretary of the department:
+If you pay the registration fee (and later want to get reimbursed, you must send an email to finance (afdpsico@ugr.es) with the following documents:
 
 1. **Invoice** issued to the University of Granada (VAT/CIF (ES)Q1818002F). Once you receive your invoice make sure it is addressed to the university but that your name appears as well.
 2. The description should state something like: `registration of (your name) for the course/conference XXX.`
