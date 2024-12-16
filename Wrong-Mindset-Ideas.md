@@ -20,9 +20,16 @@ This page is intended to document some of these ideas to act as a form of archiv
 
 ## What is going on (with ES)?
 
+This idea started back in 2021 when Isabelle Ehrlich was doing her PhD and was confused about effect sizes. We thought that putting together a seminar, workshop, book, site or some other format would be a nice way of finally figuring out what is going on with this and of providing psychologist/cog. neuroscientists with a platform to check when in doubt. This probably would require collaboration with statisticians or statistics-knowledgeable psychologist.
+
 ## CIMCYC Hackaton
 
+Transitioning from MATLAB to Python for (f)MRI analysis is a common goal among several researchers at the CIMCYC, but the shift can be daunting due to the legacy of curated MATLAB pipelines. This hackathon seeks to address this challenge by organizing a focused joint effort to develop an institute-wide Python pipeline for fMRI analysis. Participants will collaborate to design a versatile tool tailored to the diverse needs of CIMCYC researchers. Initially thought out by Javier Ortiz-Tudela and Carlos González-García, it'd probably be good to involve Ana P. Palenciano, Ivan Padezhki, Michelle Hefner and David López (not exhaustive list).
+
 ## NCC Podcasts Site
+Since 2023, the Cognitive Neuroscience course has tasked students with creating podcast episodes in small group sessions. The project has gotten a lot of attention from both students and professors. This idea proposes creating an online interactive repository to host these podcast episodes, making them easily accessible to a broader audience. The repository would feature user-friendly capabilities, such as browsing and filtering options, to enhance usability. Chus Maraver and Ana P. Palenciano have expressed interest in extending this initiative to other courses they teach. A shared site could strengthen the impact and visibility of student work.
 
 ## Negative Decoding
+When working with machine learning classifiers, encountering significantly below-chance accuracy is often dismissed as an artifact. However, these outcomes might hold meaningful insights—if properly understood. This seminar/workshop would aim to investigate the phenomenon of negative decoding, addressing questions such as: Are these results interpretable? When and how can they be meaningful? By engaging computational scientists and mathematicians, the seminar will encourage interdisciplinary collaboration to explore this overlooked topic. This is something that we often encounter but I saw Paula Pena posting about it today on Discord and thought that this could become a WM idea.
+
 
