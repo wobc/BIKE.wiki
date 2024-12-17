@@ -21,4 +21,4 @@ If you are joining the meeting remotely, let other lab members know so that we c
 
 ### MRI
 MRI screening forms are available under:
-`~/bike_warehouse/documents/mri`
+`~/BIKE Warehouse/documents/mri`
