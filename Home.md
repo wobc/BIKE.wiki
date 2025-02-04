@@ -1,6 +1,6 @@
-# Welcome to the Bikelab Wikis!
+# Welcome to the BIKE cluster wikis!
 
-We're excited to have you here! This space serves as a collection of resources, guides, and documentation related to the *[Bikelab](https://github.com/wobc/not-a-lab/wiki/Lab-manifesto)*.
+We're excited to have you here! This space serves as a collection of resources, guides, and documentation related to the *[BIKE cluster](https://github.com/wobc/not-a-lab/wiki/Lab-manifesto)*.
 
 
 You'll find a comprehensive list of available wikis in the sidebar, covering various topics and key information. 
