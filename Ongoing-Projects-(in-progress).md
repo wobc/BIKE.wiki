@@ -42,8 +42,7 @@ TBD
 ## The representational architecture of fast learning through abstraction (FLARE)
 <details>
   <summary>More info</summary>
-
-**Reference and acknowledgments**
+#### Reference and acknowledgments
 Project PID2023-149428NB-I00 funded by MICIU/AEI/10.13039/501100011033 and by ERDF/EU
 
 
