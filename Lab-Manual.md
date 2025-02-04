@@ -13,7 +13,7 @@ We expect all core lab members (i.e., predocs, postdocs and PIs) to actively eng
 
 ### Weekly meetings
 
-There is a weekly lab meeting in which we discuss our own projects as well as interesting research from other groups in the form of journal clubs. The date and time of these meetings is decided at the beginning of each semester to accommodate the schedules of core lab members. Please, do not schedule participants or other meetings on the selected time slot (unless absolutely necessary). A log of our past (and a plan for upcoming) meetings is currently maintained by Johanna Voeller and can be found [here](https://docs.google.com/spreadsheets/d/1-djFS-MrGt-ThuWoMwCUDlBgJ4aZ2P8RjFF1kN0kuQs/edit?usp=sharing). As of right now, the lab meetings take place on: 
+There is a weekly lab meeting in which we discuss our own projects as well as interesting research from other groups in the form of journal clubs. The date and time of these meetings is decided at the beginning of each semester to accommodate the schedules of core lab members. Please, do not schedule participants or other meetings on the selected time slot (unless absolutely necessary). A log of our past (and a plan for upcoming) meetings is currently maintained by Johannah Voeller and can be found [here](https://docs.google.com/spreadsheets/d/1-djFS-MrGt-ThuWoMwCUDlBgJ4aZ2P8RjFF1kN0kuQs/edit?usp=sharing). As of right now, the lab meetings take place on: 
 
 **Tuesdays from 11:00 to 12:00** _at the CIMCYC (Seminario 04)._
 
