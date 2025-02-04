@@ -5,9 +5,8 @@ This page contains all projects related to the Bike cluster.
 <details>
 
   <summary>More info</summary>
-
-### Reference and acknowledgments
-Project PID2023-149428NB-I00 funded by MICIU/AEI/10.13039/501100011033 and by ERDF/EU
+### Reference
+PID2023-151104NA-I00
 
 ### Short summary
 Lifetime experiences that shape our identity are stored within our neural systems as memory traces or engrams. However, these memory engrams are not always immediately accessible; often, they require specific stimuli to initiate their retrieval. Understanding the factors that contribute to a successful retrieval cue is a fundamental inquiry within cognitive sciences.The primary goal of AWAKE is to introduce a fresh perspective on efficiently triggering the recollection of episodic memories in humans. Over the past five decades, the prevailing consensus has been that an effective cue should match how memories were initially stored. However, this static perspective overlooks the widely accepted dynamic nature of human episodic memory. In contrast to this prevailing view, I propose the Engram Specificity
@@ -43,8 +42,9 @@ TBD
 <details>
   <summary>More info</summary>
 
-### Reference
-PID2023-151104NA-I00
+### Reference and acknowledgments
+Project PID2023-149428NB-I00 funded by MICIU/AEI/10.13039/501100011033 and by ERDF/EU
+
 
 ### Short summary
 Part of the perceptual knowledge we acquire in everyday life does not rely on repeated exposure or training: a single significant event can induce robust changes on brain activity and behavior. Such one-shot perceptual learning emerges during development in parallel to incremental learning and plays a crucial role when evidence is scarce or ambiguous. However, while most cognitive neuroscientists agree on its relevance to our adaptation abilities, the neural and cognitive computations driving one-shot learning remain largely unknown.
