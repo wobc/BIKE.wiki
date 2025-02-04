@@ -1,8 +1,10 @@
 This page contains all projects related to the Bike cluster. 
 
-***
+## Awakening episodic memories through updated cueing (AWAKE)
+
 <details>
-  <summary>Awakening episodic memories through updated cueing (AWAKE)</summary>
+
+  <summary>More info</summary>
 
 ### Reference
 PID2023-151104NA-I00
@@ -37,8 +39,9 @@ TBD
 TBD
 </details>
 
+## The representational architecture of fast learning through abstraction (FLARE)
 <details>
-  <summary>The representational architecture of fast learning through abstraction (FLARE)</summary>
+  <summary>More info</summary>
 
 ### Reference
 PID2023-151104NA-I00
