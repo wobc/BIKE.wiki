@@ -1,6 +1,6 @@
 ## 1. 	We are learning all together.
 
-As a young team, we are also learning to be your colleagues and supervisors. This has some benefits (we have more time for you and we still have a recent contact with the lab) but we could make some mistakes. Please, let us know if something is not working for you. We will be really thankful for your feedback and try to make the environment as good as possible for everyone.
+As a team of junior PIs, we are also learning to be your colleagues and supervisors. This has some benefits (we have more time for you and we still have a recent contact with the lab) but we could make some mistakes. Please, let us know if something is not working for you. We will be really thankful for your feedback and try to make the environment as good as possible for everyone.
 
 ## 2. 	We aim to do the best possible science,  but not at any cost.
 
@@ -8,7 +8,7 @@ There is no doubt that we aspire to do our very best contribution as scientists.
 
 ## 3. 	Transparency and open science.
 
-Sharing is living. But sharing is also the best way to learn, to make science advance and to be sure that we are in a good direction. Make sure that your data and code are always available for others in the lab, in a format that anyone can understand (more in Open Science Wiki). Maybe you can feel ashamed of sharing ugly code if you are learning but you should not. In general, there is not a good reason to keep your code “hidden “from others.
+Sharing is living. But sharing is also the best way to learn, to make science advance and to be sure that we are in a good direction. Make sure that your data and code are always available for others in the cluster, in a format that anyone can understand (more in Open Science Wiki). Maybe you can feel ashamed of sharing ugly code if you are learning but you should not. In general, there is not a good reason to keep your code “hidden “from others.
 
 ## 4. 	Work-life balance.
 
