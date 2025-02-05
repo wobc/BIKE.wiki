@@ -1,8 +1,8 @@
 # **BIKE Manual**
 
 ##### Table of Contents  
-* [General notes on lab culture](#general-notes-on-lab-culture) 
-* [Meetings in the lab](#meetings-in-the-lab) 
+* [General notes](#general-notes-on-lab-culture) 
+* [Meetings(#meetings-in-the-cluster) 
 * [Documents](#documents) 
 
 ## General notes on lab culture
