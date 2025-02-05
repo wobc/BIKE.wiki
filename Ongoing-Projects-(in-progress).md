@@ -76,7 +76,7 @@ Pablo Moreno
 TBD
 
 ### Associated Repositories
-- [FLARE-WP1-Exp1](https://github.com/gonzalezgarcia/FLARE-WP1-Exp1) (private repo for now -- contact @gonzalezgarcia for access)
+- [FLARE-WP1-Exp1](https://github.com/gonzalezgarcia/FLARE-WP1-Exp1) (private repo for now -- contact [@gonzalezgarcia](https://github.com/gonzalezgarcia) for access)
 
   
 </details>
