@@ -1,4 +1,4 @@
-# **BIKE Lab Manual**
+# **BIKE Manual**
 
 ##### Table of Contents  
 * [General notes on lab culture](#general-notes-on-lab-culture) 
