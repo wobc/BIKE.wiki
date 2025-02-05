@@ -1,4 +1,4 @@
-This page contains all projects related to the Bike cluster. 
+This page contains all projects related to the BIKE cluster. 
 
 ## Awakening episodic memories through updated cueing (AWAKE)
 
