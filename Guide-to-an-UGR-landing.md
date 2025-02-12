@@ -124,6 +124,15 @@ The first step is to get access to the Oficina Virtual, so you might want to che
 
 If you want to set up your mail client on Mac, make sure to set the IMAP server following the [instructions for Thunderbird](https://csirc.ugr.es/informacion/documentos/tutoriales/correo/thunderbird). You just need to input imap.ugr.es and smtp.ugr.es as incoming and outgoing servers respectively.
 
+**Important info regarding your UGR mail**
+Since email services at the University of Granada are provided using public resources, storage capacity is limited. To ensure optimal performance and fair usage across all users, the following automatic rules are in place:
+
+- Emails in the INBOX remain available for 30 days after receipt. After this period, they are automatically moved to a system-created folder named BUZONdeEntradaUGR.
+- Emails in BUZONdeEntradaUGR that remain unclassified or unarchived for over one year will be permanently deleted. Users must move emails they wish to keep to other folders.
+- Sent emails (SENT folder and its subfolders) older than one year are periodically deleted unless moved to another folder.
+
+To archive the mails, you just need to create your own folder by accessing your email via the browser > "Configuración" > "Carpetas" > "Crear". What is saved in that folder will never be deleted. The maximum storage capacity of each account is 2GB but can be requested to be expanded if maxed out.
+
 ### **How do I access the UGR network (VPN)?**
 
 [Here](https://csirc.ugr.es/informacion/presentacion/tutoriales/vpn) you can find the official guide (in Spanish only). We should probably summarise the key points in English at some point.
