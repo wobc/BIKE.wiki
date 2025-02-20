@@ -231,6 +231,27 @@ At the  CIMCYC, participant recruitment for studies is done through the SONA sys
     - **Study Passwords:** Option to create passwords for additional verification before participant sign-up (e.g., confirming fMRI screening eligibility).
     - **Manual Participant Addition:** Use participant IDs to manually add participants who cannot sign up through the usual process.
 
+### **How to access to neuroNAS server?**
+
+
+WINDOWS 10 OR PREVIOUS
+
+* right click on This PC
+* select Map network drive
+* In the “map network drive” window select “Z:” as the drive letter to map the directory to in the “Drive:” box
+* In the “folder:” box type in “\\neuronas.ugr.es\Data” without the quotes
+
+MAC
+
+* open a finder window
+* Click on “Go” and then select “Connect to server”
+* Enter the IP address and click on connect:
+* smb://neuronas.ugr.es\Data
+* the drive should appear as another drive in your Mac
+
+> [!IMPORTANT]
+Use your username using only capital letters. For example, instead of _Biker_ or _biker_ go for _BIKER_.
+
 ### **How do I get an office?**
 Once you’ve signed your contract, your PI will need to ask for access to an office of the CIMCYC. If you're a PI, you should have been assigned an office by the beginning of your contract.
 
