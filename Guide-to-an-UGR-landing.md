@@ -9,6 +9,7 @@
 
 - [Funding](#funding)
  
+- [Tools](#tools)
 
 
 ## Bureaucracy
@@ -370,3 +371,8 @@ The scholarships will have a minimum total endowment of €500 and a maximum of 
 - Fulbright
   - [More info](https://fulbright.es/programas-y-becas/convocatorias/investigacion-predoctoral/2024-2025/1861/)
 
+## Tools
+### Zotero
+[Zotero](https://www.zotero.org/) is an amazing tool for literature management (and more). It allows to store pdfs of your library and it then helps tremendously with reference when writing your own papers. Additionally, you can sync your library of pdfs between multiple computers, which is very useful for some of us. However, there's a downside. Zotero provides 300 MB free storage for each user, which is enough for syncing metadata but not PDFs. They provide subscription plans (e.g. 2GB storage for $20/year) that help support the development of Zotero.
+
+In case you would prefer an alternative to subscribing, luckily, it is possible to sync metadata via Zotero and the (bulky) PDFs via another cloud storage. In particular, we can make use of the large storage space in Google Drive that comes with our UGR account to store our library there. Please, [check out this link for step-by-step instructions](https://niwaka-ame.github.io/articles/sync-zotero.html).
