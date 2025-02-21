@@ -231,26 +231,6 @@ At the  CIMCYC, participant recruitment for studies is done through the SONA sys
     - **Study Passwords:** Option to create passwords for additional verification before participant sign-up (e.g., confirming fMRI screening eligibility).
     - **Manual Participant Addition:** Use participant IDs to manually add participants who cannot sign up through the usual process.
 
-### **How to access to neuroNAS server?**
-
-
-WINDOWS 10 OR PREVIOUS
-
-* right click on This PC
-* select Map network drive
-* In the “map network drive” window select “Z:” as the drive letter to map the directory to in the “Drive:” box
-* In the “folder:” box type in “\\neuronas.ugr.es\Data” without the quotes
-
-MAC
-
-* open a finder window
-* Click on “Go” and then select “Connect to server”
-* Enter the IP address and click on connect:
-* smb://neuronas.ugr.es\Data
-* the drive should appear as another drive in your Mac
-
-> [!IMPORTANT]
-Use your username using only capital letters. For example, instead of _Biker_ or _biker_ go for _BIKER_.
 
 ### **How do I get an office?**
 Once you’ve signed your contract, your PI will need to ask for access to an office of the CIMCYC. If you're a PI, you should have been assigned an office by the beginning of your contract.
@@ -397,4 +377,38 @@ The scholarships will have a minimum total endowment of €500 and a maximum of 
 [Zotero](https://www.zotero.org/) is an amazing tool for literature management (and more). It allows to store pdfs of your library and it then helps tremendously with reference when writing your own papers. Additionally, you can sync your library of pdfs between multiple computers, which is very useful for some of us. However, there's a downside. Zotero provides 300 MB free storage for each user, which is enough for syncing metadata but not PDFs. They provide subscription plans (e.g. 2GB storage for $20/year) that help support the development of Zotero.
 
 In case you would prefer an alternative to subscribing, luckily, it is possible to sync metadata via Zotero and the (bulky) PDFs via another cloud storage. In particular, we can make use of the large storage space in Google Drive that comes with our UGR account to store our library there. Please, [check out this link for step-by-step instructions](https://niwaka-ame.github.io/articles/sync-zotero.html).
-> NOTE: The article is a bit outdated so if you are using the last version of Zotero (i.e. 7 onwards) then you might want to take a look at [this](https://forums.zotero.org/discussion/116679/zotero-7-and-zotfile).
+> The article is a bit outdated so if you are using the last version of Zotero (i.e. 7 onwards) then you might want to take a look at [this](https://forums.zotero.org/discussion/116679/zotero-7-and-zotfile).
+
+### NeuroNAS and NeuroRipper
+
+_NeuroNAS_ is a NAS unit we use in our project to store and work on data collaboratively. Conveniently, it is locally connected to _NeuroRipper_, a powerful analysis server. You can also mount NeuroNAS as a drive in your machine to work directly on the data bypassing NeuroRipper.
+
+> [!IMPORTANT]
+You will only be able to access to NeuroNAS and NeuroRipper if you are connected to the UGR network. That is, if you are physically at a UGR campus, or if you VPN to the UGR network remotely. Reminder on [how to connect to UGR VPN](#how-do-i-access-the-ugr-network-vpn).
+
+#### How to get an account on NeuroNAS and NeuroRipper?
+Send an email to Carlos (``cgonzalez at ugr dot es``) requesting an account
+
+#### How to access NeuroNAS?
+
+##### WINDOWS
+1. right click on This PC
+2. select Map network drive
+3. In the “map network drive” window select ``Z:`` as the drive letter to map the directory to in the ``Drive:`` box
+4. In the “folder:” box type in ``\\neuronas.ugr.es\Data”`` without the quotes
+
+##### MAC
+1. open a finder window
+2. Click on “Go” and then select “Connect to server”
+3. Enter the IP address and click on connect:
+4. ``smb://neuronas.ugr.es\Data``
+5. the drive should appear as another drive in your Mac
+
+> [!NOTE]
+If you are 100% sure your password is correct and still you can't log in through Finder, try typing your username using only capital letters. For example, instead of _Biker_ or _biker_ go for _BIKER_.
+
+
+#### How to access NeuroRipper?
+1. Download “Microsoft Remote Desktop” (already installed in Windows)
+2. PC name: Enter PC name or IP. Ask Carlos if unsure.
+3. Enter your server credentials.
