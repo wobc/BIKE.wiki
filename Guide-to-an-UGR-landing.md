@@ -412,3 +412,10 @@ If you are 100% sure your password is correct and still you can't log in through
 1. Download “Microsoft Remote Desktop” (already installed in Windows)
 2. PC name: Enter PC name or IP. Ask Carlos if unsure.
 3. Enter your server credentials.
+
+### CIMCYC JATOS server
+Officially, “JATOS (Just Another Tool for Online Studies) helps you set up and run your online studies on your own server”. It is an open source, cross-platform web application with a graphical user interface (GUI) that greatly simplifies setting up and communicating with a web server to host online studies that are written in JavaScript.
+
+The CIMCYC owns a private server running JATOS that ensures all data protection policies are enforced in our online experiments (the data never leave the UGR network). The aim of this guide is to ease the process of making your experiment available in the CIMCYC server (so that you can send a link to your participants) as well as downloading your data from the CIMCYC server to your machine.
+
+If you are a member of the CIMCYC, you can apply for an account [here](https://cimcyc.ugr.es/investigacion/equipamiento/servidor-jatos). If you are not a member (e.g. you’re a PhD student), a member has to apply for you (i.e. ask your supervisor).
