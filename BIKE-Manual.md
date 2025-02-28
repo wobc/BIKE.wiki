@@ -2,7 +2,7 @@
 
 ##### Table of Contents  
 * [General notes](#general-notes-on-lab-culture) 
-* [Meetings(#meetings-in-the-cluster) 
+* [Meetings](#meetings-in-the-cluster) 
 * [Documents](#documents) 
 
 ## General notes on lab culture
