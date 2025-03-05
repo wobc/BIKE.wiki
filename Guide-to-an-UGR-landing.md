@@ -419,3 +419,9 @@ Officially, “JATOS (Just Another Tool for Online Studies) helps you set up and
 The CIMCYC owns a private server running JATOS that ensures all data protection policies are enforced in our online experiments (the data never leave the UGR network). The aim of this guide is to ease the process of making your experiment available in the CIMCYC server (so that you can send a link to your participants) as well as downloading your data from the CIMCYC server to your machine.
 
 If you are a member of the CIMCYC, you can apply for an account [here](https://cimcyc.ugr.es/investigacion/equipamiento/servidor-jatos). If you are not a member (e.g. you’re a PhD student), a member has to apply for you (i.e. ask your supervisor).
+
+### MATLAB
+
+The University of Granada signed an agreement with MathWorks for the entire university community that allows access to MATLAB, Simulink and other products from campus and off, on any device. It also includes access to MathWorks learning resources (including online training at your own pace).
+
+More info and installation instructions [here](https://csirc.ugr.es/informacion/servicios/mathworks)
