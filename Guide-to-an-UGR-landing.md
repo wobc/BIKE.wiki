@@ -11,6 +11,7 @@
  
 - [Tools](#tools)
 
+- [Life outside Uni](#life-outside-uni)
 
 ## Bureaucracy
 ### How do I become a member of the CIMCYC?
@@ -425,3 +426,22 @@ If you are a member of the CIMCYC, you can apply for an account [here](https://c
 The University of Granada signed an agreement with MathWorks for the entire university community that allows access to MATLAB, Simulink and other products from campus and off, on any device. It also includes access to MathWorks learning resources (including online training at your own pace).
 
 More info and installation instructions [here](https://csirc.ugr.es/informacion/servicios/mathworks)
+
+## Life Outside Uni
+### Here's a concise, practical entry for your wiki section titled:
+
+---
+
+### How do I get my medicine if I still don't have my *tarjeta sanitaria*?
+
+When you first arrive, it can take several months to receive your **tarjeta sanitaria** (health card). However, you don't have to wait for this physical card to access prescribed medications:
+
+1. **Visit your *Centro de Salud*** and provide the necessary documents (usually including your NIE, *empadronamiento*, and proof of health insurance eligibility).
+2. **Request your NUHSA number** (Número Único de Historia de Salud de Andalucía). This number typically begins with **AN** and acts as your provisional health identification number.
+3. **Use the NUHSA number** to:
+   - Schedule medical appointments.
+   - Receive medical prescriptions.
+   - Pick up prescribed medicines directly at any pharmacy (the process is slightly faster once you have the actual card, but the number alone is sufficient).
+
+**Important:**  
+If you initially encounter confusion or delays at your *Centro de Salud*, make sure to explicitly request your NUHSA number. This is especially important as some administrative staff may not immediately provide or recognize the need for it, particularly when processing international documents.
