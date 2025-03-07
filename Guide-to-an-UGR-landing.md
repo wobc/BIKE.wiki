@@ -428,10 +428,6 @@ The University of Granada signed an agreement with MathWorks for the entire univ
 More info and installation instructions [here](https://csirc.ugr.es/informacion/servicios/mathworks)
 
 ## Life Outside Uni
-### Here's a concise, practical entry for your wiki section titled:
-
----
-
 ### How do I get my medicine if I still don't have my *tarjeta sanitaria*?
 
 When you first arrive, it can take several months to receive your **tarjeta sanitaria** (health card). However, you don't have to wait for this physical card to access prescribed medications:
