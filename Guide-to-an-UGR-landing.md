@@ -105,6 +105,7 @@ To do it, follow the next steps:
 ### New e-processing for Commissioners and Cost Centre Managers: How do I proceed?
 
 Main users: PDI
+
 **This new e-processing is aimed at shortening the administrative processing period for the payment of subsistence allowances.**
 
 
