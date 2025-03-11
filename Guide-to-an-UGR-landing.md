@@ -104,6 +104,10 @@ To do it, follow the next steps:
 
 ### New e-processing for Commissioners and Cost Centre Managers: How do I proceed?
 
+Main users: PDI
+**This new e-processing is aimed at shortening the administrative processing period for the payment of subsistence allowances.**
+
+
 ### How do I get the mandatory initial medical check?
 
 Once you've started your job, you'll receive an email from ssp@ugr.es (subject: "Vigilancia de la Salud. Convocatoria reconocimiento medico laboral"). Attached to the email is a pdf document with your NIE/DNI as title. This document is valid for 3 months and entitles you to go to a medical lab to give a blood and urine sample. Once this is done, you will need to book an appointment (CITA PREVIA) via [this website](https://ciges2.ugr.es). Click on "Cita previa" (on the left), then "usarios registrados" -> "Acepto las condiciones" -> "Solicitar cita previa" Then you have to enter your details or check the pre-entered details. If you're not Spanish but have a NIE, make sure to put "Otro" not "DNI". Then click on the blue arrow on the right lower corner (sometimes also "CONTINUAR"). Now you need to choose the place: "Servicio de Salud y Prevención de Riesgos Laborales" Then click "CONTINUAR" and choose "CITA RECONOCIMIENTO MÉDICO LABORAL" and click on "CONTINUAR" again. You will then need to choose a date and time for your medical appointment.
