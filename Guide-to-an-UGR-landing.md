@@ -14,6 +14,8 @@
 - [Life outside Uni](#life-outside-uni)
 
 ## Bureaucracy
+### What's new: New e-processing for Commissioners and Cost Centre Managers
+
 ### How do I become a member of the CIMCYC?
 You will find all the necessary information here: https://cimcyc.ugr.es/informacion/documentos/adscripcion. In short, you need to fill in the corresponding form and submit it together with all the necessary documents (on the above website, you find templates for all required documents). The submission is done via that same site. You just need to upload all the documents with the browse button and then press send.
 
