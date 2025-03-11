@@ -106,7 +106,7 @@ To do it, follow the next steps:
 
 Main users: PDI
 
-**This new e-processing is aimed at shortening the administrative processing period for the payment of subsistence allowances.**
+**This new e-processing is aimed at openness in internal management and at shortening administrative processing periods for the payment of subsistence allowances.**
 
 
 ### How do I get the mandatory initial medical check?
