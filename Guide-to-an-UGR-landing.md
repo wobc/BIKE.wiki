@@ -101,12 +101,12 @@ To do it, follow the next steps:
   - In "Medio de locomoción", select the appropriate one (e.g. "Avión")
 - Click a few times on "Continue" until the option "Grabar" is available. This will save the request and send it to 1) the person responsible for the centro de gasto, and 2) the head of the department. Once they both accept it, the PERLICO will be authorized!
 
+
+### New e-processing for Commissioners and Cost Centre Managers: How do I proceed?
+
 ### How do I get the mandatory initial medical check?
 
 Once you've started your job, you'll receive an email from ssp@ugr.es (subject: "Vigilancia de la Salud. Convocatoria reconocimiento medico laboral"). Attached to the email is a pdf document with your NIE/DNI as title. This document is valid for 3 months and entitles you to go to a medical lab to give a blood and urine sample. Once this is done, you will need to book an appointment (CITA PREVIA) via [this website](https://ciges2.ugr.es). Click on "Cita previa" (on the left), then "usarios registrados" -> "Acepto las condiciones" -> "Solicitar cita previa" Then you have to enter your details or check the pre-entered details. If you're not Spanish but have a NIE, make sure to put "Otro" not "DNI". Then click on the blue arrow on the right lower corner (sometimes also "CONTINUAR"). Now you need to choose the place: "Servicio de Salud y Prevención de Riesgos Laborales" Then click "CONTINUAR" and choose "CITA RECONOCIMIENTO MÉDICO LABORAL" and click on "CONTINUAR" again. You will then need to choose a date and time for your medical appointment.
-
-
-### New e-processing for Commissioners and Cost Centre Managers: How do I proceed?
 
 ## Online resources
 ### **How do I get access to the Oficina Virtual?** 
