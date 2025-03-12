@@ -114,15 +114,27 @@ Main users: PDI
 - Enabling an internal management of statements (flow of statements/validations)
 - Digitalized management of supporting documentation
 - Openness of internal management
-- Shortening administrative processing periods for the payment of subsistence allowances (dietas)
+- Shortening administrative processing periods for the payment of subsistence allowances [dietas]
 
-####5 Simple Steps:
+**5 Simple Steps:**
 
 1. Registered the Committee. The Committee is registered on the system. Supporting documentation is uploaded.
 2. Sent to the Paymaster Cashier [Caja Pagadora]. The Committee is sent to the Paymaster Cashier for review.
 3. Validated/Sent to Commissioner. The Committee is validated or sent to the Commissioner.
 4. Validated/Sent to Cost Centre Manager. The Committee is validated or sent to the Cost Centre Manager.
 5. Finalised. The Committee is completed and closed on the system.
+
+**How do I access?**
+
+Go into 'Oficina Virtual UGR' and click on 'Consulta Comisiones Servicio'.
+
+As a Commissioner, you can carry out several actions:
+
+Search for 'Comisiones de Servicio', taking into account fields such as ‘Commission Code’ [Código de Comisión], ‘Financial Year’ [Ejercicio] or ‘Internal Status’ [Estado interno].
+
+
+### How do I get the TUI?
+### How 
 
 
 ### How do I get the mandatory initial medical check?
