@@ -102,9 +102,9 @@ To do it, follow the next steps:
 - Click a few times on "Continue" until the option "Grabar" is available. This will save the request and send it to 1) the person responsible for the centro de gasto, and 2) the head of the department. Once they both accept it, the PERLICO will be authorized!
 
 
-### New e-processing for Commissioners ['Comisionados'] and Cost Centre Managers ['Responsables de Centro de Gasto']: How do I proceed?
+### New e-processing for Commissioners [Comisionados] and Cost Centre Managers [Responsables de Centro de Gasto]: How do I proceed?
 
-Committees of General Services Management for Commissioners
+Committees [Comisiones] of General Services Management for Commissioners
 
 Main users: PDI
 
@@ -116,10 +116,10 @@ Main users: PDI
 - Openness of internal management
 - Shortening administrative processing periods for the payment of subsistence allowances (dietas)
 
-####5 Steps:
+####5 Simple Steps:
 
-1. Registered the Committee ['Comisión']. The Committee is registered on the system. Supporting documentation is uploaded.
-2. Sent to the Paymaster Cashier ['Caja Pagadora']. The Committee is sent to the Paymaster Cashier for review.
+1. Registered the Committee. The Committee is registered on the system. Supporting documentation is uploaded.
+2. Sent to the Paymaster Cashier [Caja Pagadora]. The Committee is sent to the Paymaster Cashier for review.
 3. Validated/Sent to Commissioner. The Committee is validated or sent to the Commissioner.
 4. Validated/Sent to Cost Centre Manager. The Committee is validated or sent to the Cost Centre Manager.
 5. Finalised. The Committee is completed and closed on the system.
