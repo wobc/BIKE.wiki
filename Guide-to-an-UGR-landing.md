@@ -134,8 +134,7 @@ Search for 'Comisiones de Servicio', taking into account fields such as ‘Commi
 
 
 ### How do I get the TUI?
-### How 
-
+### How can I translate institutional terms for my tasks at UGR?
 
 ### How do I get the mandatory initial medical check?
 
