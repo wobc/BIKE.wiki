@@ -104,9 +104,22 @@ To do it, follow the next steps:
 
 ### New e-processing for Commissioners and Cost Centre Managers: How do I proceed?
 
+Committees of General Services Management for Commissioners
+
 Main users: PDI
 
-**This new e-processing is aimed at openness in internal management and at shortening administrative processing periods for the payment of subsistence allowances.**
+**This new e-processing is aimed at:**
+
+- Consulting data in a centralized way
+- Enabling an internal management of statements (flow of statements/validations)
+- Digitalized management of supporting documentation
+- Openness of internal management
+- Shortening administrative processing periods for the payment of subsistence allowances (dietas)
+
+####5 Steps:
+
+1. Registered the Comisión ['Committee']. The Committee is registered on the system. Supporting documentation is uploaded.
+2. Sent to the Paymaster Cashier ['Caja Pagadora']. The Commission is sent to the paying cashier for review.
 
 
 ### How do I get the mandatory initial medical check?
