@@ -142,13 +142,17 @@ You have to send an email to serviciopdi@ugr.es stating that you want to get acc
 
 You will get an email with your credentials. Go to https://oficinavirtual.ugr.es/ and you will be required to change provided password and to enable two-factor identification.
 
-_Buenos días,_
+_Buenos días:_
 
 _Como parte de mi nuevo contrato con la UGR solicito acceso a la Oficina Virtual._
 
 _Nombre completo: William James; DNI: 01000100-X_
 
-_Si necesitan alguna otra información, no duden en pedirla. Muchas gracias de antemano, William._
+_Si necesitan alguna otra información, no duden en pedirla. 
+
+Muchas gracias de antemano, 
+
+William_
 
 
 ### How do I get the TUI?
