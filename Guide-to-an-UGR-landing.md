@@ -148,11 +148,11 @@ _Como parte de mi nuevo contrato con la UGR solicito acceso a la Oficina Virtual
 
 _Nombre completo: William James; DNI: 01000100-X_
 
-_Si necesitan alguna otra información, no duden en pedirla. 
+_Si necesitan alguna otra información, no duden en pedirla._ 
 
-Muchas gracias de antemano, 
+_Muchas gracias de antemano,_ 
 
-William_
+_William_
 
 
 ### How do I get the TUI?
