@@ -153,7 +153,7 @@ _Si necesitan alguna otra información, no duden en pedirla. Muchas gracias de a
 
 ### How do I get the TUI?
 
-Once you have received the PDF document with your credentials to access 'Acceso Identificado', you will be able to apply for/receive your TUI card at the PDI office located on C/ Santa Lucía, 8, 18071, Granada, Spain. Also, you could ask for your TUI card at a Banco Santander office located on the different UGR campus. Bear in mind that they will take a photo of you on the spot at the office where you will receive your TUI card. Alternatively, you could upload a photo of you on 'Acceso Identificado', so that this photo is included on your TUI card.
+Once you have received the PDF document with your credentials to enter 'Acceso Identificado', you will be able to apply for/receive your TUI card at the PDI office located on C/ Santa Lucía, 8, 18071, Granada, Spain. Also, you could ask for your TUI card at a Banco Santander office located on the different UGR campus. Bear in mind that they will take a photo of you on the spot at the office where you will receive your TUI card. Alternatively, you could upload a photo of you on 'Acceso Identificado', so that this photo is included on your TUI card.
 
 
 UGR App
