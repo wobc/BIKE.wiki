@@ -132,10 +132,6 @@ As a Commissioner, you can carry out several actions:
 
 Search for 'Comisiones de Servicio', taking into account fields such as ‘Commission Code’ [Código de Comisión], ‘Financial Year’ [Ejercicio] or ‘Internal Status’ [Estado interno].
 
-
-### How do I get the TUI?
-### How can I translate institutional terms for my tasks at UGR?
-
 ### How do I get the mandatory initial medical check?
 
 Once you've started your job, you'll receive an email from ssp@ugr.es (subject: "Vigilancia de la Salud. Convocatoria reconocimiento medico laboral"). Attached to the email is a pdf document with your NIE/DNI as title. This document is valid for 3 months and entitles you to go to a medical lab to give a blood and urine sample. Once this is done, you will need to book an appointment (CITA PREVIA) via [this website](https://ciges2.ugr.es). Click on "Cita previa" (on the left), then "usarios registrados" -> "Acepto las condiciones" -> "Solicitar cita previa" Then you have to enter your details or check the pre-entered details. If you're not Spanish but have a NIE, make sure to put "Otro" not "DNI". Then click on the blue arrow on the right lower corner (sometimes also "CONTINUAR"). Now you need to choose the place: "Servicio de Salud y Prevención de Riesgos Laborales" Then click "CONTINUAR" and choose "CITA RECONOCIMIENTO MÉDICO LABORAL" and click on "CONTINUAR" again. You will then need to choose a date and time for your medical appointment.
@@ -153,6 +149,16 @@ _Como parte de mi nuevo contrato con la UGR solicito acceso a la Oficina Virtual
 _Nombre completo: William James; DNI: 01000100-X_
 
 _Si necesitan alguna otra información, no duden en pedirla. Muchas gracias de antemano, William._
+
+
+### How do I get the TUI?
+
+Once you have received the PDF document with your credentials to access 'Acceso Identificado', you will be able to apply for/receive your TUI card at the PDI office located on C/ Santa Lucía, 8, 18071, Granada, Spain. Also, you could ask for your TUI card at a Banco Santander office located on the different UGR campus. Bear in mind that they will take a photo of you on the spot at the office where you will receive your TUI card. Alternatively, you could upload a photo of you on 'Acceso Identificado', so that this photo is included on your TUI card.
+
+
+UGR App
+
+You have not received your credentials Acceso Identificado
 
 
 ### **How do I get an institutional email?**
@@ -225,6 +231,8 @@ Additionally, you can also contribute to infocimcyc by sending your email to `in
 **IMPORTANT**
 
 Recently, there have been problems with this process and the most effective way to solve it is to send an email to cimcyc@ugr.es including the email address you want to be added to the list. 
+
+### How can I translate institutional terms for my tasks at UGR?
 
 ## Infrastructure
 ### How do I book a space in a lab?
