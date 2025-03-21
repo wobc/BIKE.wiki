@@ -19,6 +19,9 @@ There is a weekly cluster meeting in which we discuss our own projects as well a
 
 If you are joining the meeting remotely, let other members know so that we can prepare and use the following link https://meet.jit.si/bikelab.
 
+Cognitive Neuroscience meetings - Mondays at 09.00 am - Seminario 02 (CIMCYC). To learn more about these sessions, click on here: [Meetings planning](https://docs.google.com/spreadsheets/d/18VagB3S-re-PdXOQAXi8jzf2ViFJCv3UzrIDTyJobyw/edit?gid=0#gid=0)
+
+
 ### Annual Recap Meeting 
 
 **Meeting Purpose and Structure**
