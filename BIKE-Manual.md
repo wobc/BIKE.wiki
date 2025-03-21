@@ -29,6 +29,8 @@ To learn more about these sessions, click on here: [Meetings information](https:
 
 **Memory & Language meetings information is announced weekly - Wednesdays at 02.00 pm** _at the CIMCYC (Seminario 02)._
 
+Occasionally, a weekly meeting may be cancelled for justified reasons and advance notice will be given.
+
 ### Annual Recap Meeting 
 
 **Meeting Purpose and Structure**
