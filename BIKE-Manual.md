@@ -15,12 +15,19 @@ We expect all core lab members (i.e., predocs, postdocs and PIs) to actively eng
 
 There is a weekly cluster meeting in which we discuss our own projects as well as interesting research from other groups in the form of journal clubs. The date and time of these meetings is decided at the beginning of each semester to accommodate the schedules of core cluster members. Please, do not schedule participants or other meetings on the selected time slot (unless absolutely necessary). A log of our past (and a plan for upcoming) meetings is currently maintained by Johannah Voeller and can be found [here](https://docs.google.com/spreadsheets/d/1-djFS-MrGt-ThuWoMwCUDlBgJ4aZ2P8RjFF1kN0kuQs/edit?usp=sharing). As of right now, the BIKE meetings take place on: 
 
-**Tuesdays from 11:00 to 12:00** _at the CIMCYC (Seminario 04)._
+**BIKE meetings - Tuesdays from 11:00 to 12:00** _at the CIMCYC (Seminario 04)._
 
 If you are joining the meeting remotely, let other members know so that we can prepare and use the following link https://meet.jit.si/bikelab.
 
-Cognitive Neuroscience meetings - Mondays at 09.00 am - Seminario 02 (CIMCYC). To learn more about these sessions, click on here: [Meetings planning](https://docs.google.com/spreadsheets/d/18VagB3S-re-PdXOQAXi8jzf2ViFJCv3UzrIDTyJobyw/edit?gid=0#gid=0)
+**Cognitive Neuroscience meetings - Mondays at 09.00 am - Seminario 02 (CIMCYC).** 
 
+To learn more about these sessions, click on here: [Meetings information](https://docs.google.com/spreadsheets/d/18VagB3S-re-PdXOQAXi8jzf2ViFJCv3UzrIDTyJobyw/edit?gid=0#gid=0)
+
+**Human Brain & Cognition meetings - Fridays at 12.30 am - Seminario 04 (CIMCYC).**
+
+To learn more about these sessions, click on here: [Meetings information](https://docs.google.com/spreadsheets/d/1W1WNbBFx1dOHD3_4p-JSlRqrXkRU0cNXEC3s1dGO9cM/edit?gid=0#gid=0)
+
+**Memory & Language meetings information is announced weekly - Wednesdays at 02.00 pm - Seminario 02 (CIMCYC).**
 
 ### Annual Recap Meeting 
 
