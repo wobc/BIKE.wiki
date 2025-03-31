@@ -136,6 +136,23 @@ Search for 'Comisiones de Servicio', taking into account fields such as ‘Commi
 
 Once you've started your job, you'll receive an email from ssp@ugr.es (subject: "Vigilancia de la Salud. Convocatoria reconocimiento medico laboral"). Attached to the email is a pdf document with your NIE/DNI as title. This document is valid for 3 months and entitles you to go to a medical lab to give a blood and urine sample. Once this is done, you will need to book an appointment (CITA PREVIA) via [this website](https://ciges2.ugr.es). Click on "Cita previa" (on the left), then "usarios registrados" -> "Acepto las condiciones" -> "Solicitar cita previa" Then you have to enter your details or check the pre-entered details. If you're not Spanish but have a NIE, make sure to put "Otro" not "DNI". Then click on the blue arrow on the right lower corner (sometimes also "CONTINUAR"). Now you need to choose the place: "Servicio de Salud y Prevención de Riesgos Laborales" Then click "CONTINUAR" and choose "CITA RECONOCIMIENTO MÉDICO LABORAL" and click on "CONTINUAR" again. You will then need to choose a date and time for your medical appointment.
 
+### How do I make my yearly income tax return? What does it consist of?
+
+2024 Income Tax Campaign
+Campaign Start: Wednesday, 2nd April 2025
+Link: https://sede.agenciatributaria.gob.es/Sede/en_gb/Renta.html
+
+Personal Income Tax (IRPF) is a tax payable to the State by citizens resident in Spain. It taxes the income earned over the course of a year, taking into account the personal and family circumstances of each person.
+
+How do I know if I should file my tax return, and how can I do it?
+
+To find out whether or not you are obliged to file a tax return, you must take into account the source of each income (income from work, income from movable or real estate capital, capital gains, economic activities) and the amount of each income you have obtained in the financial year for which you are filing the return.
+
+To process and file your income tax return, you have a help service, Renta WEB.
+
+Before any formality, you must identify yourself. Once you have identified yourself, you can consult your tax details online, which will allow you to acquire the draft tax return generated through the Renta WEB service.
+
+
 ## Online resources
 ### **How do I get access to the Oficina Virtual?** 
 You have to send an email to serviciopdi@ugr.es stating that you want to get access and providing your full name and your DNI/NIE/Passport. You can use the template below in Spanish.
