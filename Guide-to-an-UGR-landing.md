@@ -152,6 +152,13 @@ To process and file your income tax return, you have a help service, Renta WEB.
 
 Before any formality, you must identify yourself. Once you have identified yourself, you can consult your tax details online, which will allow you to acquire the draft tax return generated through the Renta WEB service.
 
+As a general rule, those who have obtained in 2024 income in excess of 22,000 euros, based on their total income from work (wages, salaries, pensions...), are obliged to file their personal income tax return. In other words, all citizens who have earned more than this amount must file a tax return.
+
+22,000 per year is generally applied to those who have received income from a single payer, but it is also sometimes used when income has been received from several payers.
+
+**When does the limit drop to €15,876 per year?**
+This happens when this amount comes from more than one payer, if the sum of the amounts received from the second and other payers, in order of amount, exceeds €1,500 per year.
+
 
 ## Online resources
 ### **How do I get access to the Oficina Virtual?** 
