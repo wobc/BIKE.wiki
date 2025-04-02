@@ -175,6 +175,8 @@ The documents for the registration of the conference would be:
 - Payment receipt
 - Certificate of attendance at the conference
 
+To check status of documents submission for each conference, visit the following Excel: https://docs.google.com/spreadsheets/d/1yYdiIKlsilhpkCWd8nj_xu0GCDxjYKAVH8ROzmnmwVw/edit?usp=sharing
+
 ## Online resources
 ### **How do I get access to the Oficina Virtual?** 
 You have to send an email to serviciopdi@ugr.es stating that you want to get access and providing your full name and your DNI/NIE/Passport. You can use the template below in Spanish.
