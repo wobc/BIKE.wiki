@@ -159,6 +159,21 @@ As a general rule, those who have obtained in 2024 income in excess of 22,000 eu
 **When does the limit drop to €15,876 per year?**
 This happens when this amount comes from more than one payer, if the sum of the amounts received from the second and other payers, in order of amount, exceeds €1,500 per year.
 
+### How to proceed to justify conference's expenses? ###
+
+The documents regarding the secondment (_comisión de servicio_) would be as follows:
+
+- Perlico
+- Expenditure receipt form: https://unidadeconomica.ugr.es/pages/gestion_economico_financiera/justificaciondegastosrealizados_nuevo
+- Invoices/tickets in the name of the commissioner (_comisionado_). If they are originals in paper format, they must be handed in at the secretariat
+- Boarding passes, if applicable
+- Certificate of attendance at the conference
+
+The documents for the registration of the conference would be:
+
+- Invoice in the name of the UGR
+- Payment receipt
+- Certificate of attendance at the conference
 
 ## Online resources
 ### **How do I get access to the Oficina Virtual?** 
