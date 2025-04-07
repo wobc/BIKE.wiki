@@ -164,7 +164,7 @@ This happens when this amount comes from more than one payer, if the sum of the 
 The documents regarding the secondment (_comisión de servicio_) would be as follows:
 
 - Perlico
-- Expenditure receipt form: https://unidadeconomica.ugr.es/pages/gestion_economico_financiera/justificaciondegastosrealizados_nuevo
+- Expenditure receipt form (_informe de justificación de gasto_): https://unidadeconomica.ugr.es/pages/gestion_economico_financiera/justificaciondegastosrealizados_nuevo
 - Invoices/tickets in the name of the commissioner (_comisionado_). If they are originals in paper format, they must be handed in at the secretariat
 - Boarding passes, if applicable
 - Certificate of attendance at the conference
@@ -176,6 +176,8 @@ The documents for the registration of the conference would be:
 - Certificate of attendance at the conference
 
 To check status of documents submission for each conference, visit the following Excel: https://docs.google.com/spreadsheets/d/1yYdiIKlsilhpkCWd8nj_xu0GCDxjYKAVH8ROzmnmwVw/edit?usp=sharing
+
+As for the expentiture receipt form, you must indicate the itinerary and the expenses you wish to receive. If you want to receive meals, this must be indicated in the 'Comments' (_'Observaciones'_) section.
 
 ## Online resources
 ### **How do I get access to the Oficina Virtual?** 
