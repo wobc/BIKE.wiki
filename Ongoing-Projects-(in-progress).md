@@ -1,5 +1,18 @@
 This page contains all projects related to the BIKE cluster. 
 
+### Bureaucracy regarding experiments
+
+For each batch of experimental subjects, the following documentation must be submitted:
+
+* Report [memoria] of the PI
+* Excel with the data of the participants
+* Receipt signed by the subject (if it has an electronic signature it can be delivered by email, but if it has a manual signature it must be delivered physically to the departmental secretary's office)
+* Copy of the DNI of each subject
+
+Models of the documents can be found on the following shared folder: https://drive.google.com/drive/folders/1bjL2RYTLCIq9QwFvlvVFW7ZKuxkMXOIP . In the "Alias" section of the Excel spreadsheet, please enter the DNI. 
+
+There is no established deadline to hand in those documents.
+
 ## Cognitive and Neural Computations of Semantics (CONNECTS)
 
 <details>
