@@ -1,5 +1,29 @@
 This page contains all projects related to the BIKE cluster. 
 
+## Cognitive and Neural Computations of Semantics (CONNECTS)
+
+<details>
+
+  <summary>More info</summary>
+
+### Reference
+101161992
+
+### Short summary
+In daily life, we constantly rely on the relationships between elements in our environment (referred to as semantic information) to interact efficiently with the world. This information can simplify understanding by reinforcing familiar patterns or capture attention by highlighting unexpected elements. The challenge lies in the dual nature of this information, raising questions about how and when the brain draws on stored semantic knowledge. The ERC-funded CONNECTS project addresses this cognitive paradox by offering a unified framework based on the Transfer Appropriate Processing principle. By examining neural representations, it explores how cognitive computations align with semantic congruity. Ultimately, the project aims to reconcile conflicting evidence across cognitive domains with an integrative solution.
+
+### Keywords
+Semantic congruity, object processing, scene processing, memory encoding, neuroimaging
+
+### Main PI
+[Francisco Javier Ortiz-Tudela] (https://cimcyc.ugr.es/informacion/organizacion/ORTIZTUDELA)
+
+### Working Team
+* Miriam Tortajada Gomariz
+
+### Research Support Staff
+* Elisa M.ª Herguido G.ª-Carpintero
+
 ## Awakening episodic memories through updated cueing (AWAKE)
 
 <details>
