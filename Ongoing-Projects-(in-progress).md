@@ -16,13 +16,22 @@ In daily life, we constantly rely on the relationships between elements in our e
 Semantic congruity, object processing, scene processing, memory encoding, neuroimaging
 
 ### Main PI
-[Francisco Javier Ortiz-Tudela] (https://cimcyc.ugr.es/informacion/organizacion/ORTIZTUDELA)
+[Francisco Javier Ortiz-Tudela](https://cimcyc.ugr.es/informacion/organizacion/ORTIZTUDELA)
 
 ### Working Team
 * Miriam Tortajada Gomariz
 
 ### Research Support Staff
 * Elisa M.ª Herguido G.ª-Carpintero
+
+### PhD students
+
+### Published Work
+TBD
+
+### Associated Repositories
+TBD
+</details>
 
 ## Awakening episodic memories through updated cueing (AWAKE)
 
