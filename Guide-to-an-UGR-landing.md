@@ -205,6 +205,8 @@ Once you have received the PDF document with your credentials to enter 'Acceso I
 
 ### How do I get the UGR App?
 
+You can download it on Play/App Store and enter your credentials from ‘Acceso Identificado’ to start using it. It is very useful to have the TUI card online and use it to enter UGR canteens and study rooms, borrow books from the libraries at UGR, for instance. Note: you will not be able to access CIMCYC rooms with the app, this function is only available with your physical card.
+
 ### How do I get my credentials to enter Acceso Identificado?
 
 You have not received your credentials Acceso Identificado
