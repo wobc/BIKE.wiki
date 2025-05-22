@@ -23,6 +23,8 @@ You will also need proof of enrollment into a department (that you can get by em
 
 Go to Oficina Virtual > Tarjeta de Crédito Universitaria. In “Centro de gasto” you have to input the centro de gasto of your project (also known as “Orgánica”). In “Descripción” you have to input the title of your project (shown in the project info tab under “Convocatoria”) and it will get autocompleted with a code and your name. Click on “Guardar” and wait.
 
+### How do I access CIMCYC parking with my TUI card?
+
 > [!IMPORTANT]
 > **What about monthly limits in the money you can spend with your credit card?**
 There seems to be a limit of €3,000 per month. However, this is not a hard limit, as you can request an extension of the available balance on a one-time basis. The following is an excerpt from an email from the financial department (automatically translated from an email in Spanish):
