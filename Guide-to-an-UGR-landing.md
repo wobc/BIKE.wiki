@@ -19,11 +19,11 @@ You will find all the necessary information here: https://cimcyc.ugr.es/informac
 
 You will also need proof of enrollment into a department (that you can get by emailing the head of the department => sent them a template and fill in all information that you've already got, to make it easier for them), support from two members of the CIMCYC (also via a template) and a certificate showing that you're member of a research group at the CIMCYC. To get this certificate, you need to first create an account here: https://sica2.cica.es/ Once your account is confirmed, you can download the certificate. 
 
+### How do I access CIMCYC parking with my TUI card?
+
 ### How do I get a credit card for my project?
 
 Go to Oficina Virtual > Tarjeta de Crédito Universitaria. In “Centro de gasto” you have to input the centro de gasto of your project (also known as “Orgánica”). In “Descripción” you have to input the title of your project (shown in the project info tab under “Convocatoria”) and it will get autocompleted with a code and your name. Click on “Guardar” and wait.
-
-### How do I access CIMCYC parking with my TUI card?
 
 > [!IMPORTANT]
 > **What about monthly limits in the money you can spend with your credit card?**
