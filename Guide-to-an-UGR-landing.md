@@ -289,11 +289,12 @@ Recently, there have been problems with this process and the most effective way 
 
 ## Services
 ### Where and how can I print or scan documents?
-The closest copy shop from the CIMCYC is the one within the Faculty of Pharmacy. To take advantage of their services, it is as simple as sending your files to their mail account (univercopy.farmacia@gmail.com) and then going there to pick your files up. 
+The closest copy shop from the CIMCYC is the one within the Faculty of Pharmacy (Campus de Cartuja, s/n, (18071 Granada). To take advantage of their services, it is as simple as sending your files to their mail account (univercopy.farmacia@gmail.com) and then going there to pick your files up. 
 *Note: if you own a cost centre where you can charge the costs of photocopies, provide it along with your department when you collect your documents and the copy shop staff will arrange the issuing of vouchers (you can ask for a receipt) and the subsequent issuing of invoices to the corresponding department's secretariat.
 
 Copy shop timetable: Monday to Thursday: from 08.30 am to 05.00 pm.
                      Friday: from 08.30 am to 02.00 pm.
+Contact: Germán (+34615264812)
 
 ## Infrastructure
 ### How do I book a space in a lab?
