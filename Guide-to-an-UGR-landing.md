@@ -294,7 +294,7 @@ The closest copy shop from the CIMCYC is the one within the Faculty of Pharmacy 
 
 Copy shop timetable: Monday to Thursday: from 08.30 am to 05.00 pm.
                      Friday: from 08.30 am to 02.00 pm.
-Contact: Germán (+34615264812)
+Contact: Germán (+34 615264812)
 
 ## Infrastructure
 ### How do I book a space in a lab?
