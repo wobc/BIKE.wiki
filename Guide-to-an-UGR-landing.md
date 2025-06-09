@@ -286,6 +286,7 @@ Recently, there have been problems with this process and the most effective way 
 **If you are trying to send an email to infocimcyc@listas.ugr.es, make sure you do not include attached images on your messages, it is better to include a plain link to news.**
 
 ### How can I translate institutional terms for my tasks at UGR?
+UGRTerm is a bilingual database (Spanish-English) on the academic and institutional terminology of the UGR. This tool was created at the request of the Directorate for Language Policy at Vice-Rectorate for Internationalization to address the need to manage university terminology in a systematic way: https://ugrterm.ugr.es
 
 ## Services
 ### Where and how can I print or scan documents?
