@@ -38,9 +38,9 @@ If at some point you need to make payments of more than 3,000 € you can reques
 ### Processing of conference expenses
 
 > [!IMPORTANT]
-> To be able to process conference expenses you will need to do a **PERLICO** before the conference. See next point if you have no idea what PERLICO is.
+> To be able to process conference expenses you will need to do a **PERLICO before the conference**. See next point if you have no idea what PERLICO is.
 
-The procedures differ for registration and travel.
+**The procedures differ for registration and travel.** The documents for processing the commission must be sent **after the conference**. It is established a deadline of 10 calendar days after the conference for submitting all the required documents, for instance, invoices, bank receipts, etc.
 
 #### Registration
 
