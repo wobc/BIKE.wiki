@@ -57,12 +57,18 @@ For this procedure, you must complete all the necessary documentation (also this
 
 1. If you cover all expenses with your personal card and handle hotel bookings and travel arrangements, **invoices should be in your name** (if you use the UGR card, they should be in the name of the University with its CIF/VAT).
 2. If you use a travel agency and charge the expenses to the UGR card, you **do** need to use CÓMPRAME. You will need an agency quote with a detailed description of the itinerary and costs, including accommodation. The subsequent invoice will be made out to the UGR, and you will submit both the invoice and the payment proof to us.
-3. **Expense justification**: In the travel itinerary section, each leg of the journey must be listed on a separate line, specifying the date and time of departure from the origin and the date and time of arrival at the destination. For example, if traveling from Granada to Málaga and then flying to London, you would list each leg separately. Do the same for the return trip (e.g., London - Málaga and Málaga - Granada). If the traveler is external to UGR, they must complete the Travel Allowance form.**How many days am I allowed to be out of Granada before and after a conference?**
+3. **Expense justification**: In the travel itinerary section, each leg of the journey must be listed on a separate line, specifying the date and time of departure from the origin and the date and time of arrival at the destination. For example, if traveling from Granada to Málaga and then flying to London, you would list each leg separately. Do the same for the return trip (e.g., London - Málaga and Málaga - Granada). If the traveler is external to UGR, they must complete the Travel Allowance form.
+
+**How many days am I allowed to be out of Granada before and after a conference?**
 In Europe and North Africa up to one day before and one day after the accredited days, which will coincide with those necessary to make the outward and return journeys respectively.
+
 4. Signed [Perlico](https://www.ugr.es/personal/pdi/perlico) form. 
 5. Proof of attendance, signed by the event organizer or a justificatory report or invitation letter for the meeting. This is the same document as required for registration payment.
 6. Invoices for accommodation (if you paid yourself, the invoice must be in your name, not UGR’s), train tickets, flight tickets, taxi receipts, bus tickets, etc. Photocopied receipts are not valid; originals are required.
 7. If you traveled by plane, submit your boarding passes. If you lose a boarding pass, you must provide a written explanation of the loss.
+
+#### Accommodation
+When the accommodation is shared, the invoice must be addressed to one of the researchers and the names of all of them must be specified. When calculating the commission, the total amount of the invoice is divided by the number of people who shared it.
 
 ### Visiting researchers
 The International Welcome Center has sent us this information in order to officially register the stays of international teaching staff. 
