@@ -62,6 +62,57 @@ task_data <- read_files(1:n_subs)
 n_subs = 20 # <----- This is unnecesarily hardcoded again and it is error-prone.
 av_acc <- mean(task_data$accuracy[1:n_subs])
 ```
+---
+
+### ✅ **NEW: Trace Outputs by Script of Origin**
+
+To ensure full **data provenance** and make debugging or auditing easier:
+
+> **All outputs should be saved under a folder named after the script that generated them.**
+
+Specifically:
+
+* Store outputs in the `derivatives/` folder.
+* Create a subfolder named exactly after the script (without `.py`).
+* Save all intermediate or final outputs of that script there.
+
+#### 🔧 Example
+
+For a script named:
+
+```
+analysis_scripts/01_preprocessing.py
+```
+
+Outputs should go in:
+
+```
+derivatives/01_preprocessing/cleaned_data.csv
+derivatives/01_preprocessing/log_preprocessing.txt
+```
+
+#### 💡 Benefits
+
+* Easy to trace outputs to their origin
+* Reduces accidental overwriting
+* Supports reproducibility and reviews
+* Keeps the `outputs/` folder clean for final results or publication figures (optional)
+
+#### 🚦 Tips
+
+* Use the same naming convention (lowercase, no spaces, underscores if needed)
+* If a script creates multiple outputs, still keep them in the same subfolder
+* If a second script uses those files, make a note in comments or filenames (e.g., `from 01_preprocessing`)
+
+---
+
+
+
+
 - Comment extensively your scripts. This was said before, but it is really important.
 - Try to **keep your scripts short**; below 100 lines ideally. In this [paper](https://doi.org/10.1371/journal.pcbi.1007358) you can find very useful recommendations.
 - A single script should either process or aggregate, never both. If you are running, computing, or analysing something at the participant level, create a separate script for aggregating the results of that computation. This will ease debugging. 
+
+
+
+
