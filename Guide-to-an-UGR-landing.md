@@ -62,6 +62,9 @@ For this procedure, you must complete all the necessary documentation (also this
 **How many days am I allowed to be out of Granada before and after a conference?**
 In Europe and North Africa up to one day before and one day after the accredited days, which will coincide with those necessary to make the outward and return journeys respectively.
 
+**Is it possible to justify travelling to and from a conference from a place other than Granada, even from another country?**
+Ideally, you should travel from and to Granada because you work for the UGR. If this is not suitable for you for justified reasons, you should think about a closed combination, for example, Málaga-Porto, Porto-Málaga, as long as you provide an explanatory report with the justified reasons for making the journey from and to that place. If your situation is even more complex, you can try to justify it by providing an explanatory report underlining the reasons for the chosen combination.
+
 4. Signed [Perlico](https://www.ugr.es/personal/pdi/perlico) form. 
 5. Proof of attendance, signed by the event organizer or a justificatory report or invitation letter for the meeting. This is the same document as required for registration payment.
 6. Invoices for accommodation (if you paid yourself, the invoice must be in your name, not UGR’s), train tickets, flight tickets, taxi receipts, bus tickets, etc. Photocopied receipts are not valid; originals are required.
