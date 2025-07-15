@@ -409,6 +409,14 @@ The ability to develop a bibliographic investigation to answer a specific resear
 
 6) synthesizing the evidence and formulate conclusions that respond to the research question and, therefore, to the objective of the study.
 
+## Hiring
+### Vice-Rectorate for Research and Knowledge Transfer
+
+- What happens if a person with a contract resigns from it once it has started?
+The refund of the withheld money will be applied for.
+
+- Does this resigned contract have to be offered to the next person on the list of candidates? 
+First, the Vice-Rectorate staff will ask the PI of the project if he wants to hire the following person on the list of candidates, if she/he does not want to, the contract will not be offered and another call for applications can be published. 
 
 ## Funding
 
