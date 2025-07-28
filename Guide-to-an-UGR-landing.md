@@ -353,7 +353,15 @@ At the  CIMCYC, participant recruitment for studies is done through the SONA sys
 
 
 ### **How do I get an office?**
-Once you’ve signed your contract, your PI will need to ask for access to an office of the CIMCYC. If you're a PI, you should have been assigned an office by the beginning of your contract.
+Once you’ve signed your contract, your PI will need to request access to an office at the CIMCYC.
+
+To do this:
+
+1. Fill out the office request form available in the "Acceso Restringido" section of the CIMCYC website.
+2. The PI can include comments or specific office suggestions directly on the form.
+3. Additionally, the PI can email Pedro Guerra to suggest where the new member should sit or to follow up on the request.
+
+💡 Note: If you're a PI, you should already have been assigned an office by the beginning of your contract.
 
 ### **Once I've been assigned an office, how do I access it?**
 The lazy way is to ask the concierge for the key (i.e. card) to your office. Once it's been assigned to you, the concierge will see that you are allowed to take that key. This in principle can work indefinitely, but I highly recommend trying to get your own personal card so that you don't depend on the concierge. To do that:
