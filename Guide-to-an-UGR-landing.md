@@ -315,14 +315,14 @@ You generally have two options:
 
 1. **Use the Uni's printing service (CIC).**
 *Note: the system can feel a bit cumbersome, but it is the official way to go through UGR services.*
-To print a poster through the university, you first need to request a *petición de servicio* via the CIC platform (see entry above on how to get an account on that platform[How do I get an account at the CIC?]). In the request form, select your *centro de gasto* (cost center) and in the “servicio solicitado” field simply write *impresión póster (tela)* or *impresión póster (papel)* depending on the support you want.
+To print a poster through the university, you first need to request a *petición de servicio* via the CIC platform (see entry above on [how to get an account on that platform](#how-do-i-get-an-account-at-the-cic)). In the request form, select your *centro de gasto* (cost center) and in the “servicio solicitado” field simply write *impresión póster (tela)* or *impresión póster (papel)* depending on the support you want.
 
    Once submitted, the system will automatically generate a request number. This number then allows you to book a time slot at the "Impresión de pósters" tab on that same website. Finally, up-to 24h before the slot you must send your poster via email with the following info:
 
 - Address: lai@ugr.es
 - Message: Adjunto el póster del hueco XXX (día XXX de XXXX a las XX:XX), para su impresión en XXXX.
 
-The poster will then be printed during your slot and be ready to pick up next to the Facultad de Ciencias.
+The poster will then be printed during your slot and be ready to pick up next to the Facultad de Ciencias (https://maps.app.goo.gl/m9XkwYq8WU2S7wVX8).
 
 2. **Print at a private copy shop.**
    A common alternative is to go through a local copy shop in the city center:
