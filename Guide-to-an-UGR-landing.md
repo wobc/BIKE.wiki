@@ -393,12 +393,17 @@ To do this:
 
 💡 Note: If you're a PI, you should already have been assigned an office by the beginning of your contract.
 
+### ** How can I be assigned an office?
+
+The PI of the research project that the person will join must grant them permission by filling out the form available for this purpose at the Restricted Access section of the CIMCYC website (https://cimcyc.ugr.es/informacion/restringido/acceso). The fields must be completed with the personal data of the person who will be joining and the labs to which they will have access to.
+
 ### **Once I've been assigned an office, how do I access it?**
 The lazy way is to ask the concierge for the key (i.e. card) to your office. Once it's been assigned to you, the concierge will see that you are allowed to take that key. This in principle can work indefinitely, but I highly recommend trying to get your own personal card so that you don't depend on the concierge. To do that:
 * Go to [Oficina Virtual](https://oficinavirtual.ugr.es) and enter your credentials
 * Select "Solicitud Tarjeta/Carné Universitario (TUI)" and follow instructions
 * You will probably have to go to a nearby building (Facultad de Económicas) to pick it up.
 * Once you have it, you will have to update it so that it has access to your room (and any lab you have been assigned to). This can be done in several places, but probably the most convenient one is by the concierge. You will see this little gray square where you have to tap on with your card until you see a green light (TODO: add picture).
+
 
 ### **How can I book a CIMCYC meeting room/seminar/conference room?**
 * Go to https://sucre.ugr.es/ and click on "Institutos y Centros de Investigación"
