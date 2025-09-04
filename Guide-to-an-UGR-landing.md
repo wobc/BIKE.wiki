@@ -307,6 +307,33 @@ Copy shop timetable: Monday to Thursday: from 08.30 am to 05.00 pm.
                      Friday: from 08.30 am to 02.00 pm.
 Contact: Germán (+34 615264812)
 
+### Where can I print a poster for a conference?
+You generally have two options:
+
+1. **Use the Uni's printing service (CIC).**
+*Note: the system can feel a bit cumbersome, but it is the official way to go through UGR services.*
+To print a poster through the university, you first need to request a *petición de servicio* via the CIC platform. In the request form, select your *centro de gasto* (cost center) and in the “servicio solicitado” field simply write *impresión póster (tela)* or *impresión póster (papel)* depending on the support you want.
+
+   Once submitted, the system will automatically generate a request number. This number then allows you to book a time slot at the "Impresión de pósters" tab on that same website. Finally, up-to 24h before the slot you must send your poster via email with the following info:
+
+- Address: lai@ugr.es
+- Message: Adjunto el póster del hueco XXX (día XXX de XXXX a las XX:XX), para su impresión en XXXX.
+
+The poster will then be printed during your slot and be ready to pick up next to the Facultad de Ciencias.
+
+2. **Print at a private copy shop.**
+   A common alternative is to go through a local copy shop in the city center:
+
+   * **Address:** Calle Dr. Severo Ochoa, 3, Centro, 18001 Granada
+   * **Phone/WhatsApp:** +34 958 27 51 50
+
+If you plan to charge the printing cost to a university cost center, the responsible person for the cost center must first contact the copy shop via WhatsApp, providing:
+
+   * the cost center code, and
+   * the names of the people authorized to use it.
+
+Once this is done, you can simply send your poster file to the copy shop or bring it in a USB stick and pick it up there. The lady picking up the phone is very friendly and used to work with uni people, so feel free to call them for questions.
+
 ## Infrastructure
 ### How do I book a space in a lab?
 
