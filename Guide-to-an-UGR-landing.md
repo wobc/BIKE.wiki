@@ -393,7 +393,7 @@ To do this:
 
 💡 Note: If you're a PI, you should already have been assigned an office by the beginning of your contract.
 
-### ** How can I be assigned an office?
+### **How can I be assigned an office?**
 
 The PI of the research project that the person will join must grant them permission by filling out the form available for this purpose at the Restricted Access section of the CIMCYC website (https://cimcyc.ugr.es/informacion/restringido/acceso). The fields must be completed with the personal data of the person who will be joining and the labs to which they will have access to.
 
