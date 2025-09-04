@@ -295,6 +295,9 @@ Recently, there have been problems with this process and the most effective way 
 
 **If you are trying to send an email to infocimcyc@listas.ugr.es, make sure you do not include attached images on your messages, it is better to include a plain link to news.**
 
+### How do I get an account at the CIC?
+You must submit a pdf form with the info about the responsible person for the cost center (you have to do this whether you are a PI, a student or a postdoc). You can find the form here: https://intranet-cic.ugr.es/.
+
 ### How can I translate institutional terms for my tasks at UGR?
 UGRTerm is a bilingual database (Spanish-English) on the academic and institutional terminology of the UGR. This tool was created at the request of the Directorate for Language Policy at Vice-Rectorate for Internationalization to address the need to manage university terminology in a systematic way: https://ugrterm.ugr.es
 
@@ -312,7 +315,7 @@ You generally have two options:
 
 1. **Use the Uni's printing service (CIC).**
 *Note: the system can feel a bit cumbersome, but it is the official way to go through UGR services.*
-To print a poster through the university, you first need to request a *petición de servicio* via the CIC platform. In the request form, select your *centro de gasto* (cost center) and in the “servicio solicitado” field simply write *impresión póster (tela)* or *impresión póster (papel)* depending on the support you want.
+To print a poster through the university, you first need to request a *petición de servicio* via the CIC platform (see entry above on how to get an account on that platform[How do I get an account at the CIC?]). In the request form, select your *centro de gasto* (cost center) and in the “servicio solicitado” field simply write *impresión póster (tela)* or *impresión póster (papel)* depending on the support you want.
 
    Once submitted, the system will automatically generate a request number. This number then allows you to book a time slot at the "Impresión de pósters" tab on that same website. Finally, up-to 24h before the slot you must send your poster via email with the following info:
 
