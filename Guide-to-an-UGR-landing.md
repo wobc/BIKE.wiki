@@ -213,11 +213,7 @@ _William_
 You can download it on Play/App Store and enter your credentials from ‘Acceso Identificado’ to start using it. It is a very useful mobile app to have the TUI card online and use it to enter UGR canteens and study rooms, borrow books from the libraries at UGR, for instance. Note: you will not be able to access CIMCYC rooms with the app, this function is only available with your physical card.
 
 ### How do I get my credentials to enter Acceso Identificado?
-You have not received your credentials Acceso Identificado
-Tiene que enviar un correo electrónico a [serviciopdi@ugr.es](mailto:serviciopdi@ugr.es) con los siguientes datos: Nombre y apellidos, NIF y fecha de inicio del contrato (SOLO PARA LOS CONTRATADOS POR PRIMERA VEZ).
-Una vez obtenga su acceso identificado, puede pasar por cualquier oficina del Santander, (dentro de los campus universitarios) para solicitar/recoger su tarjeta como personal investigador (TUI)
-
-In order to receive your credentials to enter Acceso Identificad, you have to send an email to serviciopdi@ugr.es with the following information: Name and surname, NIF/NIE and start date of the contract (only for first time hirers).
+If you have not received yet your credentials to enter Acceso Identificado, you need to send an email to serviciopdi@ugr.es with the following information: Name and surname, NIF/NIE and start date of the contract (only for first time hirers).
 
 ### How do I get the TUI?
 Once you have received the PDF document with your credentials to enter 'Acceso Identificado', you will be able to apply for/receive your TUI card at the PDI office located on C/ Santa Lucía, 8, 18071, Granada, Spain. Also, you could ask for your TUI card at a Banco Santander office located on the different UGR campus. Bear in mind that they will take a photo of you on the spot at the office where you will receive your TUI card. Alternatively, you could upload a photo of you on 'Acceso Identificado', so that this photo is included on your TUI card.
