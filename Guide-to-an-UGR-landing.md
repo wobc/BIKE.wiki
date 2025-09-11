@@ -398,7 +398,7 @@ The lazy way is to ask the concierge for the key (i.e. card) to your office. Onc
 * Select "Solicitud Tarjeta/Carné Universitario (TUI)" and follow instructions.
 
 **What if I am at the University of Granada for a short research stay and I do not have the right to get credentials?**
-If this is your situation, then you can access your office with the available temporary card of each lab which you can find at the reception. Previously, your supervisor at the CIMCYC should have given you permission to access the correspondent labs by filling a form out with your personal data. Note: there is only 1 available card for each lab, so please be aware that you will need to ask for it when coming to the CIMCYC and return it back to the reception when going back home everyday.
+If this is your situation, then you can access your office with the available temporary card of each lab which you can find at the CIMCYC reception. Previously, your supervisor at the CIMCYC should have given you permission to access the correspondent labs by filling a form out with your personal data. Note: there is only 1 available card for each lab, so please be aware that you will need to ask for it when entering the CIMCYC and return it back to the reception when going back home everyday.
 
 * You will probably have to go to a nearby building (Facultad de Económicas) to pick it up.
 * Once you have it, you will have to update it so that it has access to your room (and any lab you have been assigned to). This can be done in several places, but probably the most convenient one is by the concierge. You will see this little gray square where you have to tap on with your card until you see a green light (TODO: add picture).
