@@ -55,7 +55,7 @@ If you pay the registration fee (and later want to get reimbursed, you must send
 
 For this procedure, you must complete all the necessary documentation (also this document: https://unidadeconomica.ugr.es/pages/gestion_economico_financiera/justificaciondegastosrealizados_nuevo-doc) as if you were requesting a travel allowance, keeping in mind the following:
 
-1. If you cover all expenses with your personal card and handle hotel bookings and travel arrangements, **invoices should be in your name** (if you use the UGR card, they should be in the name of the University with its CIF/VAT).
+1. Whether you cover all expenses with your personal card or with the UGR card to handle hotel bookings and travel arrangements, **invoices should always be in your name**.
 2. If you use a travel agency and charge the expenses to the UGR card, you **do** need to use CÓMPRAME. You will need an agency quote with a detailed description of the itinerary and costs, including accommodation. The subsequent invoice will be made out to the UGR, and you will submit both the invoice and the payment proof to us.
 3. **Expense justification**: In the travel itinerary section, each leg of the journey must be listed on a separate line, specifying the date and time of departure from the origin and the date and time of arrival at the destination. For example, if traveling from Granada to Málaga and then flying to London, you would list each leg separately. Do the same for the return trip (e.g., London - Málaga and Málaga - Granada). If the traveler is external to UGR, they must complete the Travel Allowance form.
 
