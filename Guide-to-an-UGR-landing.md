@@ -40,10 +40,9 @@ If at some point you need to make payments of more than 3,000 € you can reques
 > [!IMPORTANT]
 > To be able to process conference expenses you will need to do a **PERLICO before the conference**. See next point if you have no idea what PERLICO is.
 
-**The procedures differ for registration and travel.** The documents for processing the commission must be sent **after the conference**. It is established a deadline of 10 calendar days after the conference for submitting all the required documents, for instance, invoices, bank receipts, etc.
+**The procedures differ for registration and travel.** The main difference is that registration should always be addressed to UGR and travel and accommodation should be addressed to the researcher. The documents for processing the commission must be sent **after the conference**. It is established a deadline of 10 calendar days after the conference for submitting all the required documents, for instance, invoices, bank receipts, etc.
 
 #### Registration
-
 If you pay the registration fee (and later want to get reimbursed, you must send an email to finance (afdpsico@ugr.es) with the following documents:
 
 1. **Invoice** issued to the University of Granada (VAT/CIF (ES)Q1818002F). Once you receive your invoice make sure it is addressed to the university but that your name appears as well.
@@ -52,7 +51,6 @@ If you pay the registration fee (and later want to get reimbursed, you must send
 4. **Proof or certificate of attendance**. Since registration is often paid well in advance, you can bring the invoice and payment receipt immediately, and the proof of attendance can be provided after the event.
 
 #### Travel
-
 For this procedure, you must complete all the necessary documentation (also this document: https://unidadeconomica.ugr.es/pages/gestion_economico_financiera/justificaciondegastosrealizados_nuevo-doc) as if you were requesting a travel allowance, keeping in mind the following:
 
 1. Whether you cover all expenses with your personal card or with the UGR card to handle hotel bookings and travel arrangements, **invoices should always be in your name**.
@@ -71,7 +69,7 @@ Ideally, you should travel from and to Granada because you work for the UGR. If 
 7. If you traveled by plane, submit your boarding passes. If you lose a boarding pass, you must provide a written explanation of the loss.
 
 #### Accommodation
-When the accommodation is shared, the invoice must be addressed to one of the researchers and the names of all of them must be specified. When calculating the commission, the total amount of the invoice is divided by the number of people who shared it.
+When the accommodation is shared, the invoice must be addressed to one of the researchers and the names of all of them must be specified. When calculating the commission, the total amount of the invoice is divided by the number of people who shared it. Also, you will be asked to submit a explanatory note where you have to indicate both the distribution of the invoice total amount and the fact that several people are sharing the accommodation (reasons).
 
 ### Visiting researchers
 The International Welcome Center has sent us this information in order to officially register the stays of international teaching staff. 
