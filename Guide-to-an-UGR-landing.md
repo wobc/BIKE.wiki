@@ -61,7 +61,7 @@ For this procedure, you must complete all the necessary documentation (also this
 In Europe and North Africa up to one day before and one day after the accredited days, which will coincide with those necessary to make the outward and return journeys respectively.
 
 **Is it possible to justify travelling to and from a conference from a place other than Granada, even from another country?**
-Ideally, you should travel from and to Granada because you work for the UGR. If this is not suitable for you for justified reasons, you should think about a closed combination, for example, Málaga-Porto, Porto-Málaga, as long as you provide an explanatory report with the justified reasons for making the journey from and to that place. If your situation is even more complex, you can try to justify it by providing an explanatory report underlining the reasons for the chosen combination.
+Ideally, you should travel from and to Granada because you work for the UGR. If this is not suitable for you for justified reasons, you should think about a closed combination, for example, Málaga-Porto, Porto-Málaga, as long as you provide an explanatory note with the justified reasons for making the journey from and to that place. If your situation is even more complex, you can try to justify it by providing an explanatory note underlining the reasons for the chosen combination.
 
 4. Signed [Perlico](https://www.ugr.es/personal/pdi/perlico) form. 
 5. Proof of attendance, signed by the event organizer or a justificatory report or invitation letter for the meeting. This is the same document as required for registration payment.
@@ -69,7 +69,7 @@ Ideally, you should travel from and to Granada because you work for the UGR. If 
 7. If you traveled by plane, submit your boarding passes. If you lose a boarding pass, you must provide a written explanation of the loss.
 
 #### Accommodation
-When the accommodation is shared, the invoice must be addressed to one of the researchers and the names of all of them must be specified. When calculating the commission, the total amount of the invoice is divided by the number of people who shared it. Also, you will be asked to submit a explanatory note where you have to indicate both the distribution of the invoice total amount and the fact that several people are sharing the accommodation (reasons).
+When the accommodation is shared, the invoice must be addressed to one of the researchers and the names of all of them must be specified. When calculating the commission, the total amount of the invoice is divided by the number of people who shared it. Also, you will be asked to submit an explanatory note where you have to indicate both the distribution of the invoice total amount and the fact that several people are sharing the accommodation (reasons).
 
 ### Visiting researchers
 The International Welcome Center has sent us this information in order to officially register the stays of international teaching staff. 
