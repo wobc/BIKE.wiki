@@ -57,6 +57,10 @@ For this procedure, you must complete all the necessary documentation (also this
 2. If you use a travel agency and charge the expenses to the UGR card, you **do** need to use CÓMPRAME. You will need an agency quote with a detailed description of the itinerary and costs, including accommodation. The subsequent invoice will be made out to the UGR, and you will submit both the invoice and the payment proof to us.
 3. **Expense justification**: In the travel itinerary section, each leg of the journey must be listed on a separate line, specifying the date and time of departure from the origin and the date and time of arrival at the destination. For example, if traveling from Granada to Málaga and then flying to London, you would list each leg separately. Do the same for the return trip (e.g., London - Málaga and Málaga - Granada). If the traveler is external to UGR, they must complete the Travel Allowance form.
 
+**How do I complete the 'justificación de gastos' document'?**
+
+- Indicate the days you were abroad, so that the secretariat can calculate the expenses for 'manutención'.
+
 **How many days am I allowed to be out of Granada before and after a conference?**
 In Europe and North Africa up to one day before and one day after the accredited days, which will coincide with those necessary to make the outward and return journeys respectively.
 
