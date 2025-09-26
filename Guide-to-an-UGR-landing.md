@@ -73,7 +73,7 @@ Ideally, you should travel from and to Granada because you work for the UGR. If 
 7. If you traveled by plane, submit your boarding passes. If you lose a boarding pass, you must provide a written explanation of the loss.
 
 #### Accommodation
-When the accommodation is shared, the invoice must be addressed to one of the researchers and the names of all of them must be specified. When calculating the commission, the total amount of the invoice is divided by the number of people who shared it. Also, you will be asked to submit an explanatory note where you have to indicate both the distribution of the invoice total amount and the fact that several people are sharing the accommodation (reasons).
+When the accommodation is shared, **the invoice must be addressed to one of the researchers** and the names of all of them must be specified. When calculating the commission, the total amount of the invoice is divided by the number of people who shared it. Also, you will be asked to submit an explanatory note where you have to indicate both the distribution of the invoice total amount and the fact that several people are sharing the accommodation (reasons).
 
 ### Visiting researchers
 The International Welcome Center has sent us this information in order to officially register the stays of international teaching staff. 
