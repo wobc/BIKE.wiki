@@ -19,6 +19,69 @@ You will find all the necessary information here: https://cimcyc.ugr.es/informac
 
 You will also need proof of enrollment into a department (that you can get by emailing the head of the department => sent them a template and fill in all information that you've already got, to make it easier for them), support from two members of the CIMCYC (also via a template) and a certificate showing that you're member of a research group at the CIMCYC. To get this certificate, you need to first create an account here: https://sica2.cica.es/ Once your account is confirmed, you can download the certificate. 
 
+Depending on your position, you will need to fill out different documents and meet different requirements: [http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2025-02/Criterios adscripción CIMCYC-cambiosJunio22_DEF_Cambio_Normativa_2024_2025.pdf](http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2025-02/Criterios%20adscripcio%CC%81n%20CIMCYC-cambiosJunio22_DEF_Cambio_Normativa_2024_2025.pdf). **But we’ll try to explain the steps as clearly as possible on this page.**
+
+Becoming a CIMCYC member might take a while… Take a deep breath and, whenever you’re ready, start reading the steps below.
+
+**1º Collect the necessary documents.** There are quite a few, and it may take several days to get them all. May the patience be with you.
+- If you’re a **postdoc** (*B.- PDI-T. Personal investigador doctor con vinculación temporal a la Universidad de Granada*), you need the following documentation:
+    - Fill out the following application. Complete only the first page (last name, first name, and email), the **TIPO 2** orange section (including the 5 articles in **ANEXO 2**), sign it, and ignore the rest: [http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2023-02/SOLICITUD PARA LA INCORPORACIÓN AL CIMCYC_actualizado_2023.docx](http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2023-02/SOLICITUD%20PARA%20LA%20INCORPORACIO%CC%81N%20AL%20CIMCYC_actualizado_2023.docx)
+    - You must be a member of an *equipo de trabajo* of a research project (make sure you are). Request the certificate from the **Vicerrectorado de Investigación** in the first section of this website:
+    https://vit.ugr.es/pages/proyectos/certificados. Log in with your *acceso identificativo* credentials. Once inside, go to *“Acreditar la DIRECCIÓN Y PARTICIPACIÓN en PROYECTOS de Investigación” > “Participación en proyectos de investigación”* and request it. After your request, it may take a few days before the certificate is sent to your UGR email.
+    - Fill out this document (aval) and ask the **Head of Department** (currently Charo Rueda) to sign it: [http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2022-09/Modelo Aval Consejo de Dpto..docx](http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2022-09/Modelo%20Aval%20Consejo%20de%20Dpto..docx)
+    - Fill out this document and have it signed by **two different CIMCYC members** (so you’ll end up with two of these aval/guarantees):
+    [http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2022-04/Modelo Aval Miembro de Instituto.docx](http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2022-04/Modelo%20Aval%20Miembro%20de%20Instituto.docx)
+    - You need to be **part of an official CIMCYC research group**, for instance HUM379: *Neurociencia Cognitiva*. Contact the head of the group, who will include you via the **SICA** platform (https://sica.juntadeandalucia.es/). To be included, you’ll need to register, enter your CV details, and generate a CV in CVN-FECYT format (see next point). Once included, go to *SICA > Agrup-AN* (your research group should appear) > *Informe de pertenencia a grupos* to get the certification PDF.
+    - Fill out and download your CV in **CVN-FECYT** format, either from SICA (recommended) or from the original site: https://cvn.fecyt.es/editor/#HOME
+    - **At this stage, you should have:**
+        - The application
+        - The Vicerrectorado certificate showing participation in a project.
+        - The head of department aval (garantee).
+        - The 2 researchers avales (garantees).
+        - The SICA certification of research group membership.
+        - The CVN (CV with FECYT format).
+- If you’re a **predoc or research assistant non-doctor** (*C.- PDI-F or PIC*):
+    - Before, starting… You need to have a **contract of at least 12 months** duration! If you do, keep going.
+    - Fill out the following application. Complete only the first page (last name, first name, and email), the **TIPO 3** green section, sign it, and ignore the rest: [http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2023-02/SOLICITUD PARA LA INCORPORACIÓN AL CIMCYC_actualizado_2023.docx](http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2023-02/SOLICITUD%20PARA%20LA%20INCORPORACIO%CC%81N%20AL%20CIMCYC_actualizado_2023.docx)
+    - Your **tutor** must be a CIMCYC member and accept your admission: [http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2022-04/Modelo Aval Tutor-a alumno-a.docx](http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2022-04/Modelo%20Aval%20Tutor-a%20alumno-a.docx)
+    - Fill out this document (aval) and ask the **Head of Department** (currently Charo Rueda) to sign it: [http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2022-09/Modelo Aval Consejo de Dpto..docx](http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2022-09/Modelo%20Aval%20Consejo%20de%20Dpto..docx)
+    - Fill out this document and have it signed by **two different CIMCYC members** (so you’ll end up with two of these aval/guarantees): [http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2022-04/Modelo Aval Miembro de Instituto.docx](http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2022-04/Modelo%20Aval%20Miembro%20de%20Instituto.docx)
+    - You need to be **part of an official CIMCYC research group**, for instance HUM379: *Neurociencia Cognitiva*. Contact the head of the group, who will include you via the **SICA** platform (https://sica.juntadeandalucia.es/). To be included, you’ll need to register, enter your CV details, and generate a CV in CVN-FECYT format (see next point). Once included, go to *SICA > Agrup-AN* (your research group should appear) > *Informe de pertenencia a grupos* to get the certification PDF.
+    - Fill out and download your CV in **CVN-FECYT** format, either from SICA (recommended) or from the original site: https://cvn.fecyt.es/editor/#HOME
+    - **At this stage, you should have:**
+        - The application.
+        - The Head of Department guarantee.
+        - The tutor guarantee (*aval*).
+        - Two researcher guarantees (*aval*).
+        - The SICA certification of research group membership.
+        - The CVN (FECYT format).
+
+**2º Send the documentation to CIMCYC secretary via Sede Electrónica.** 
+1. Go to https://sede.ugr.es/. 
+2. Find the procedure "Solicitud genérica” > “Solicitud genérica para la UGR”. Access the procedure.
+3. In “Destino en UGR *” (recipient) find the *Centro de Investigación Mente Cerebro y Comportamiento (CIMCYC)*. 
+4. Merge all documents from the previous step in a PDF and upload it. 
+5. in ‘Exposición de hechos *’ you can write something like: I’m currently a postdoc/predoc at CIMCYC and I’m uploading the required documentation to become a member of the research center.
+6. in ‘Petición *’ you can write something like: ‘“I request that my application to become a member of CIMCYC be processed’.
+7. Submit!
+
+**3º Wait until you get news.**
+Now, you’ll have to wait because the CIMCYC committee will meet, process your request, and send you feedback by email. If something is missing, they’ll let you know by email, don’t worry. Once accepted, they will send you another guarantee (*aval*) signed by CIMCYC itself. You’re almost done. 
+
+**4º Last step!**
+Now, you have to submit another *“Solicitud genérica”* (see Step 2), but this time addressed to the **Vicerrectorado de Investigación**.
+
+You have to upload a merged PDF with the following documents: 
+
+- The CIMCYC guarantee (you got it in the previous step).
+- The Head of Department guarantee (from the step 1).
+- The following application: http://cimcyc.ugr.es/sites/centros/cimcyc/public/ficheros/extendidas/2022-09/MODELO_SOLIC_ADSCR_INSTITUTO_VIC_INV.doc
+
+The Vicerrectorado will process your request and, once approved, send you your credential. **YOU GOT IT!!!** 
+
+**5º Really the last step.**
+Before officially celebrating your membership, send the final document (the one you got in the previous step) back to the CIMCYC secretary (currently, Pedro María Guerra Muñoz).
+
 ### How do I access CIMCYC parking with my TUI card?
 
 ### How do I get a credit card for my project?
