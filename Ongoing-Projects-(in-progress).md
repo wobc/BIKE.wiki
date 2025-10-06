@@ -33,11 +33,13 @@ Semantic congruity, object processing, scene processing, memory encoding, neuroi
 
 ### Working Team
 * Miriam Tortajada Gomariz
+* Laura Cardós Vicente
+
+### PhD students
+* Linda Marleen Jacob
 
 ### Research Support Staff
 * Elisa M.ª Herguido G.ª-Carpintero
-
-### PhD students
 
 ### Published Work
 TBD
