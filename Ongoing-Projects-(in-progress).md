@@ -36,7 +36,7 @@ Semantic congruity, object processing, scene processing, memory encoding, neuroi
 * Laura Cardós Vicente
 
 ### PhD students
-* Linda Marleen Jacob
+* Linda M. Jacob
 
 ### Research Support Staff
 * Elisa M.ª Herguido G.ª-Carpintero
