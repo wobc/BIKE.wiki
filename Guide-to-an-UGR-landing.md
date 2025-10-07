@@ -370,7 +370,12 @@ UGRTerm is a bilingual database (Spanish-English) on the academic and institutio
 - **[Asta](https://asta.allen.ai/discover?redirect_from=paper-finder):** AI-based literature research.
 - **Research Rabbit:** a super helpful way to connect literature.
 - **[Connected papers](https://www.connectedpapers.com/):** graph creator of connected papers and related abstracts.
-- **[Google AI Studio](https://aistudio.google.com/prompts/new_chat):** AI for everything, such as coding, etc. and it is always in the PRO version
+- **[Google AI Studio](https://aistudio.google.com/prompts/new_chat):** AI for everything, such as coding, etc. and it is always in the PRO version.
+- **[Undermind](https://www.undermind.ai):** it helps you to do an overview in a research topic. Also, it helps you to refine question/specific topic and it gives you a lot of literature, rates how much contributes each paper to your question... Alerts can be set up for new literature.
+- **[Citation Gecko](https://citationgecko.azurewebsites.net):** it is a cluster-based tool that finds all related and most important connecting papers based on some references you give⁦.
+- **[Elicit](https://elicit.com):** to use AI to search, summarize, extract data from, and chat with over 125 million papers.
+- **[Co-STORM](https://storm.genie.stanford.edu/my-library):**
+- **[Paperguide](https://paperguide.ai/es/):** ⁦it creates smart summaries with citations. You have directly the abstracts on one side of the screen and sometimes access to the entire papers they cite (so you can check if it makes sense). They respond to a research question by citing the most relevant papers on the topic. Free version that works decently⁦. 
 
 ## Services
 ### Where and how can I print or scan documents?
@@ -618,6 +623,20 @@ The scholarships will have a minimum total endowment of €500 and a maximum of 
   - [More info](https://fulbright.es/programas-y-becas/convocatorias/investigacion-predoctoral/2024-2025/1861/)
 
 ## Tools
+
+- **Google alerts:** it is used to get notifications of 1) papers published by specific researchers & 2) papers citing specific researchers.
+- **Perplexity:** AI-based literature search.
+- **Consensus:** AI-based literature search.
+- **[Asta](https://asta.allen.ai/discover?redirect_from=paper-finder):** AI-based literature research.
+- **Research Rabbit:** a super helpful way to connect literature.
+- **[Connected papers](https://www.connectedpapers.com/):** graph creator of connected papers and related abstracts.
+- **[Google AI Studio](https://aistudio.google.com/prompts/new_chat):** AI for everything, such as coding, etc. and it is always in the PRO version.
+- **[Undermind](https://www.undermind.ai):** it helps you to do an overview in a research topic. Also, it helps you to refine question/specific topic and it gives you a lot of literature, rates how much contributes each paper to your question... Alerts can be set up for new literature.
+- **[Citation Gecko](https://citationgecko.azurewebsites.net):** it is a cluster-based tool that finds all related and most important connecting papers based on some references you give⁦.
+- **[Elicit](https://elicit.com):** to use AI to search, summarize, extract data from, and chat with over 125 million papers.
+- **[Co-STORM](https://storm.genie.stanford.edu/my-library):**
+- **[Paperguide](https://paperguide.ai/es/):** ⁦it creates smart summaries with citations. You have directly the abstracts on one side of the screen and sometimes access to the entire papers they cite (so you can check if it makes sense). They respond to a research question by citing the most relevant papers on the topic. Free version that works decently⁦. 
+
 ### Zotero
 [Zotero](https://www.zotero.org/) is an amazing tool for literature management (and more). It allows to store pdfs of your library and it then helps tremendously with reference when writing your own papers. Additionally, you can sync your library of pdfs between multiple computers, which is very useful for some of us. However, there's a downside. Zotero provides 300 MB free storage for each user, which is enough for syncing metadata but not PDFs. They provide subscription plans (e.g. 2GB storage for $20/year) that help support the development of Zotero.
 
