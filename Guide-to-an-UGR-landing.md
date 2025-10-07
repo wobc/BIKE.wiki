@@ -364,13 +364,13 @@ UGRTerm is a bilingual database (Spanish-English) on the academic and institutio
 
 ## Online tools
 
-### Google alerts: it is used to get notifications of 1) papers published by specific researchers & 2) papers citing specific researchers.
-### Perplexity: AI-based literature search.
-### Consensus: AI-based literature search.
-### Asta[https://asta.allen.ai/discover?redirect_from=paper-finder]: AI-based literature research.
-### Research Rabbit: a super helpful way to connect literature.
-### 
-
+- **Google alerts:** it is used to get notifications of 1) papers published by specific researchers & 2) papers citing specific researchers.
+- **Perplexity:** AI-based literature search.
+- **Consensus:** AI-based literature search.
+- **[Asta](https://asta.allen.ai/discover?redirect_from=paper-finder):** AI-based literature research.
+- **Research Rabbit:** a super helpful way to connect literature.
+- **[Connected papers](https://www.connectedpapers.com/):** graph creator of connected papers and related abstracts.
+- **[Google AI Studio](https://aistudio.google.com/prompts/new_chat):** AI for everything, such as coding, etc. and it is always in the PRO version
 
 ## Services
 ### Where and how can I print or scan documents?
