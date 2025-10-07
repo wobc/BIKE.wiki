@@ -362,6 +362,16 @@ You must submit a pdf form with the info about the responsible person for the co
 ### How can I translate institutional terms for my tasks at UGR?
 UGRTerm is a bilingual database (Spanish-English) on the academic and institutional terminology of the UGR. This tool was created at the request of the Directorate for Language Policy at Vice-Rectorate for Internationalization to address the need to manage university terminology in a systematic way: https://ugrterm.ugr.es
 
+## Online tools
+
+### Google alerts: it is used to get notifications of 1) papers published by specific researchers & 2) papers citing specific researchers.
+### Perplexity: AI-based literature search.
+### Consensus: AI-based literature search.
+### Asta[https://asta.allen.ai/discover?redirect_from=paper-finder]: AI-based literature research.
+### Research Rabbit: a super helpful way to connect literature.
+### 
+
+
 ## Services
 ### Where and how can I print or scan documents?
 The closest copy shop from the CIMCYC is the one within the Faculty of Pharmacy (Campus de Cartuja, s/n, (18071 Granada). To take advantage of their services, it is as simple as sending your files to their mail account (univercopy.farmacia@gmail.com) and then going there to pick your files up. 
