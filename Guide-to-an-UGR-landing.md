@@ -157,10 +157,11 @@ Just indicate the following data:
 
 Or by asking them to fill in the [contact form](https://docs.google.com/forms/d/e/1FAIpQLSepNhflUEwy3DXB2AAUcsWfozAuHSbO-fkGQF5AJKoIAOlBvg/viewform), which can be found on the website www.internacional.ugr.es
 
-
+### How do I declare past worked hours at the UGR?
+Instructions to complete the procedure of previous years can be found on here: https://investigacion.ugr.es/sites/vic/investigacion/public/inline-files/instrucciones_1.pdf
+Basically, if you are not the PI, hours must have been assigned to you by the PI and you will need just to access ⁦Acceso identificado>Portal del investigador (eProyecta)>Horas de dedicación⁦ 
 
 ### What is PERLICO and how do I do it?
-
 [PERLICO](https://www.ugr.es/en/node/4548) allows the processing of Leave of Absence/Licenses and Service Commissions of less than one month's duration. It is really important you request it **BEFORE** your leave (e.g. conference).
 
 To do it, follow the next steps:
