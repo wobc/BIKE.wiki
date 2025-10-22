@@ -530,6 +530,8 @@ First, the Vice-Rectorate staff will ask the PI of the project if he wants to hi
 - How do I resign a project job position?
 You must submit the following form filled out via Sede Electronica UGR through a Solicitud genérica (general request) addressed to Vicerrectorado de Investigación y Transferencia: [Resignation form](https://docs.google.com/document/d/1z5NYYTeR-E_IobsKqe1TQ-0vl_tzhevM/edit?usp=share_link&ouid=113590186876360742762&rtpof=true&sd=true)
 
+### Days off
+
 ## Funding
 
 ### Departmental travel grants
