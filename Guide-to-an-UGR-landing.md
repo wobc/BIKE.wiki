@@ -719,3 +719,6 @@ When you first arrive, it can take several months to receive your **tarjeta sani
 
 **Important:**  
 If you initially encounter confusion or delays at your *Centro de Salud*, make sure to explicitly request your NUHSA number. This is especially important as some administrative staff may not immediately provide or recognize the need for it, particularly when processing international documents.
+
+### How to purchase a bus pass to travel around Granada?
+You can buy a standard card on the bus for €2. The minimum top-up amount is €5, and you can also top up with €10, €15 and €20. Remember that you must always add funds to it with cash and only with small notes or coins. Each journey costs €0.54, and if you change buses within 1 hour, you will not be charged again.
