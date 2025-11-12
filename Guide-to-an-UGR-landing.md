@@ -281,8 +281,8 @@ You can download it on Play/App Store and enter your credentials from ‘Acceso 
 ### How do I get my credentials to enter Acceso Identificado?
 If you have not received yet your credentials to enter Acceso Identificado, you need to send an email to serviciopdi@ugr.es with the following information: Name and surname, NIF/NIE and start date of the contract (only for first time hirers).
 
-### How do I get the TUI?
-Once you have received the PDF document with your credentials to enter 'Acceso Identificado', you will be able to apply for/receive your TUI card at the PDI office located on C/ Santa Lucía, 8, 18071, Granada, Spain. Also, you could ask for your TUI card at a Banco Santander office located on the different UGR campus. Bear in mind that they will take a photo of you on the spot at the office where you will receive your TUI card. Alternatively, you could upload a photo of you on 'Acceso Identificado', so that this photo is included on your TUI card.
+### How do I get the TUI? How to renew it or how to get a new one in case of loss?
+For the first time, once you have received the PDF document with your credentials to enter 'Oficina Virtual UGR', you will be able to apply for/receive your TUI card at the PDI office located on C/ Santa Lucía, 8, 18071, Granada, Spain. Also, you can book an appointment at Oficina Virtual UGR and ask for your TUI card at a Banco Santander office located on different UGR faculties, this is the common procedure to get the TUI card in case of loss or renewal due to expiration. Bear in mind that they will take a photo of you on the spot at the office where you will receive your TUI card. Alternatively, you could upload a photo of you on 'Oficina Virtual UGR', so that the photo you choose is included on your TUI card.
 
 ### **How do I get an institutional email?**
 The first step is to get access to the Oficina Virtual, so you might want to check the previous section. Once you have your credentials to the Oficina Virtual, log in at https://oficinavirtual.ugr.es/ and in the search field type "Correo". The option "Solicitud de cuenta de correo" will show up; click on it. In the new window, under "Cuentas personales", you will find a little green cross. Click on it and just follow the instructions. You will be asked to input a username and a password and to confirm the process your password for Oficina Virtual will be required.
@@ -298,8 +298,11 @@ Since email services at the University of Granada are provided using public reso
 
 To archive the mails, you just need to create your own folder by accessing your email via the browser > "Configuración" > "Carpetas" > "Crear". What is saved in that folder will never be deleted. The maximum storage capacity of each account is 2GB but can be requested to be expanded if maxed out.
 
-### **How do I access the UGR network (VPN)?**
+### **How do I get institutional email accounts if I am not officially enrolled in or employed at the UGR?**
+UGR also offers external staff and employees of companies that provide university services a University of Granada email accounts of the type: ext.usuario@ugr.es
+To activate your email account, you must first have access to a UGR Oficina Virtual account [Oficina Virtual Personal - Personal Externo](https://csirc.ugr.es/personal/oficina-virtual#title2). To obtain your Oficina Virtual account, your IP must submit the application form above via Sede Electronica UGR (Solicitud genérica), filling in both the IP's personal data and those of the external staff (if you forget your password, you must also submit this document to request a new one): https://csirc.ugr.es/sites/centros/csirc/public/formularios/clave_accident_editable.pdf
 
+### **How do I access the UGR network (VPN)?**
 [Here](https://csirc.ugr.es/informacion/presentacion/tutoriales/vpn) you can find the official guide (in Spanish only). We should probably summarise the key points in English at some point.
 
 > [!IMPORTANT]
