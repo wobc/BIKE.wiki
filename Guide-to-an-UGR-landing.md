@@ -210,8 +210,22 @@ As a Commissioner, you can carry out several actions:
 
 Search for 'Comisiones de Servicio', taking into account fields such as ‘Commission Code’ [Código de Comisión], ‘Financial Year’ [Ejercicio] or ‘Internal Status’ [Estado interno].
 
-### How do I get the mandatory initial medical check?
+### How does eProyecta work or how to understand its interface better?
+Oficina Virtual UGR>eProyecta>Proyectos de Investigación>"Nombre del proyecto">Datos económicos
 
+What does Universitas XXI stand for? It is the accounting management app used by UGR to control research projects' accounting and process the expenses and income.
+
+What means the different status?
+
+'Disponible' [available]: what you have to spend.
+
+'Retenido' [withheld]: what is already committed because the expenditure has already been made but is still being processed.
+
+'Reservado' [reserved]: these are the amounts in the budget that were set aside for a specific purpose.
+
+Also, on eProyecta, you will able to find the specific details from your current research projects as an IP (including stickers, relevant dates and further information about them).
+
+### How do I get the mandatory initial medical check?
 Once you've started your job, you'll receive an email from ssp@ugr.es (subject: "Vigilancia de la Salud. Convocatoria reconocimiento medico laboral"). Attached to the email is a pdf document with your NIE/DNI as title. This document is valid for 3 months and entitles you to go to a medical lab to give a blood and urine sample. Once this is done, you will need to book an appointment (CITA PREVIA) via [this website](https://ciges2.ugr.es). Click on "Cita previa" (on the left), then "usarios registrados" -> "Acepto las condiciones" -> "Solicitar cita previa" Then you have to enter your details or check the pre-entered details. If you're not Spanish but have a NIE, make sure to put "Otro" not "DNI". Then click on the blue arrow on the right lower corner (sometimes also "CONTINUAR"). Now you need to choose the place: "Servicio de Salud y Prevención de Riesgos Laborales" Then click "CONTINUAR" and choose "CITA RECONOCIMIENTO MÉDICO LABORAL" and click on "CONTINUAR" again. You will then need to choose a date and time for your medical appointment.
 
 ### How do I make my yearly income tax return? What does it consist of?
