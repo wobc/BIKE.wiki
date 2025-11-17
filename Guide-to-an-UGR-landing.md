@@ -344,7 +344,6 @@ The UGR has an agreement with Microsoft so all the full Office package is freely
 
 A complete installation guide is available [here](https://csirc.ugr.es/informacion/servicios/office365#contenido0) (in Spanish).
 
-
 ### **How do I set up an online meeting?** 
 There are two options:
 
@@ -416,9 +415,14 @@ If you plan to charge the printing cost to a university cost center, the respons
 
 Once this is done, you can simply send your poster file to the copy shop or bring it in a USB stick and pick it up there. The lady picking up the phone is very friendly and used to work with uni people, so feel free to call them for questions.
 
+### UGR Health and Prevention Service (SSP)
+The Health and Prevention Service carries out activities aimed at implementing the Prevention Policy in force at the University of Granada. To achieve these objectives, there are procedures that manage the different preventive aspects and are integrated into a Prevention Management System.
+Ergonomics and applied psychosociology, developed by specialists in the field, involve the analysis and investigation of ergonomic and psychosocial risk factors in working conditions, with a view to adapting the workplace to the idiosyncrasies of each individual, as well as improving organisational aspects and interpersonal relationships that may affect well-being.
+
+If you believe that your workspace should be equipped with more ergonomic materials, or if you are looking for ways to implement improvements and preventive measures in your daily workplace at UGR, you can contact the staff in the relevant department. You will find further contact details at the following link: https://ssp.ugr.es/informacion/directorio-personal
+
 ## Infrastructure
 ### How do I book a space in a lab?
-
 This will depend on the lab as spaces are handled different for each lab. Ask your PI about concrete instructions; once you have those instructions, why don't you create an entry here?
 
 - Memory & Language lab.
@@ -426,7 +430,6 @@ This will depend on the lab as spaces are handled different for each lab. Ask yo
 - Human brain and cognition.
 
 ### How do I recruit participants?
-
 At the  CIMCYC, participant recruitment for studies is done through the SONA system (https://ugr-cimcyc.sona-systems.com/). This guide provides an overview of the process and options available for recruiting participants.
 
 1. Account Access:
