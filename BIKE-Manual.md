@@ -85,3 +85,7 @@ The discussion outcomes can be summarized informally and used as a reference thr
 ### MRI
 MRI screening forms are available under:
 `~/BIKE Warehouse/documents/mri`
+
+### Template for project folders structure
+Slides: https://drive.google.com/file/d/1Bs2NusrodeIacHREWLb6NA8yw7AgMgLV/view?usp=sharing
+README at: https://drive.google.com/drive/folders/14vzc4dFTvG1EYE8c-hCH9qtp8T0c5GfI?usp=sharing
