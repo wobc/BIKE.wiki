@@ -83,6 +83,7 @@ The Vicerrectorado will process your request and, once approved, send you your c
 Before officially celebrating your membership, send the final document (the one you got in the previous step) back to the CIMCYC secretary (currently, Pedro María Guerra Muñoz).
 
 ### How do I access CIMCYC parking with my TUI card?
+This function needs to be activated in your TUI at the CIMCYC Admin office (Isabel).
 
 ### How do I get a credit card for my project?
 
