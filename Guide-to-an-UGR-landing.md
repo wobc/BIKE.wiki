@@ -541,6 +541,9 @@ The ability to develop a bibliographic investigation to answer a specific resear
 
 6) synthesizing the evidence and formulate conclusions that respond to the research question and, therefore, to the objective of the study.
 
+### How do I use the washing machine?
+
+
 ## Hiring
 ### Vice-Rectorate for Research and Knowledge Transfer
 
