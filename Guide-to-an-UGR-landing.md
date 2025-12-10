@@ -506,6 +506,8 @@ If this is your situation, then you can access your office with the available te
 ### **Are there any available spaces for casual meetings?**
 Yes. There is one dedicated room (#304) for small meetings (max. ~6 pp). It's almost always empty (for now...) and you can book it in SUCRE.
 
+### How do I use the washing machine?
+
 ## Teaching
 ### **Grupo Docente**
 The "Grupo Docente" (i.e. _Teaching group_) is an initiative of some professors from the Faculty of Psychology that aims at enhancing the quality of our teaching. In practice, it consists of meeting once every one or two months to discuss important issues related to teaching. Sometimes these sessions are more practical in nature (e.g., _how can we deal with X situation in class, or what tools can I use to make my class more dynamic?_), and sometimes we discuss more theoretical aspects (e.g., _what is evidence-based teaching and how can we implement it?_).
@@ -540,9 +542,6 @@ The ability to develop a bibliographic investigation to answer a specific resear
 5) extracting from each study those variables that will allow unified conclusions to be reached; 
 
 6) synthesizing the evidence and formulate conclusions that respond to the research question and, therefore, to the objective of the study.
-
-### How do I use the washing machine?
-
 
 ## Hiring
 ### Vice-Rectorate for Research and Knowledge Transfer
