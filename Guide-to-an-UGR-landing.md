@@ -506,7 +506,8 @@ If this is your situation, then you can access your office with the available te
 ### **Are there any available spaces for casual meetings?**
 Yes. There is one dedicated room (#304) for small meetings (max. ~6 pp). It's almost always empty (for now...) and you can book it in SUCRE.
 
-### How do I use the washing machine?
+### How do I use the washing machine at the CIMCYC?
+Firstly, you need to book the room 355 at SUCRE where the washing machine is placed.
 
 ## Teaching
 ### **Grupo Docente**
