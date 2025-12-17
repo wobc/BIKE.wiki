@@ -507,7 +507,7 @@ If this is your situation, then you can access your office with the available te
 Yes. There is one dedicated room (#304) for small meetings (max. ~6 pp). It's almost always empty (for now...) and you can book it in SUCRE.
 
 ### How do I use the washer-dryer machine at the CIMCYC?
-First, you need to book room 355 at the CIMCYC, where the washer-dryer machine is located, this action is carried out via [SUCRE](https://sucre.ugr.es/cimcyc/).
+First, you need to book room 355 at the CIMCYC, where the washer-dryer machine is placed, this action is carried out via [SUCRE](https://sucre.ugr.es/cimcyc/). Where is room 355? It is located on the CIMCYC ground floor, past the glass door and it is the first room on the right.
 Currently, there is stock of laundry pods. For you to better understand how this specific washer-dryer machine works, find the following available user guide: https://drive.google.com/file/d/1SGuPx0kZTXPjib-ti1tdMZuLOQQ7799q/view?usp=drive_link .
 Mind that the ideal amount of towels to wash and dry at the same time should be around 10-12 units and it will last around 6 hours. Please, make use of the laundry basket we own for these purposes.
 
