@@ -128,8 +128,10 @@ Each researcher must keep their own copy of the transfer scripts inside their EE
 
 3. Copy these two files into that **study folder**:
 
-   * the `.bat` wrapper (runs the transfer)
-   * the WinSCP `.txt` script (contains the transfer logic)
+   * the `push_to_stim.bat` wrapper (runs the transfer)
+   * the WinSCP `push_to_stim.txt` script (contains the transfer logic)
+
+Both files can be found at '~BIKE_Warehouse/EEG_lab/push_data_to_server'
 
 4. **Edit the `.txt` script** and update the study/session folder name(s) so they match your study naming convention (the folder name you want to transfer).
    Key points:
