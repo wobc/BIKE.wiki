@@ -272,6 +272,10 @@ To check status of documents submission for each conference, visit the following
 
 As for the expentiture receipt form, you must indicate the itinerary and the expenses you wish to receive. If you want to receive meals, this must be indicated in the 'Comments' (_'Observaciones'_) section.
 
+### How do I get enrolled in a PhD programme (UGR's one in Psychology)?
+It is important to bear in mind that having been hired for a contract or scholarship does not mean you are directly enrolled in a PhD programme, they consist of two different separate procedures.
+First, you need to check the periods of admission and enrolment published at the website of Escuela de Posgrado.
+
 ## Online resources
 ### **How do I get access to the Oficina Virtual?** 
 You have to send an email to serviciopdi@ugr.es stating that you want to get access and providing your full name and your DNI/NIE/Passport. You can use the template below in Spanish.
