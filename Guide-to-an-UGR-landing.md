@@ -759,3 +759,5 @@ If you initially encounter confusion or delays at your *Centro de Salud*, make s
 
 ### How to purchase a bus pass to travel around Granada?
 You can buy a standard card inside any bus for €2, just ask for a 'tarjeta bonobús'. The minimum top-up amount is €5, and you can also top up with €10, €15 and €20. Remember that you must always add funds to it with cash and only with small notes or coins. Each journey costs €0.54, and if you change buses within 1 hour, you will not be charged again.
+
+### Where can I have lunch near CIMCYC?
