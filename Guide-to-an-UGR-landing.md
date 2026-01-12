@@ -323,6 +323,7 @@ To archive the mails, you just need to create your own folder by accessing your 
 ### **How do I get institutional email accounts if I am not officially enrolled in or employed at the UGR?**
 UGR also offers external staff and employees of companies that provide university services a University of Granada email accounts of the type: ext.usuario@ugr.es
 To activate your email account, you must first have access to a UGR Oficina Virtual account [Oficina Virtual Personal - Personal Externo](https://csirc.ugr.es/personal/oficina-virtual#title2). To obtain your Oficina Virtual account, your IP must submit the application form above via Sede Electronica UGR (Solicitud genérica), filling in both the IP's personal data and those of the external staff (if you forget your password, you must also submit this document to request a new one): https://csirc.ugr.es/sites/centros/csirc/public/formularios/clave_accident_editable.pdf
+Important: new credentials for external staff will be sent to the UGR account you own as UGR staff. However, for staff who does not have any UGR account available, they should go in person to the UGR CAU building.
 
 ### **How do I access the UGR network (VPN)?**
 [Here](https://csirc.ugr.es/informacion/presentacion/tutoriales/vpn) you can find the official guide (in Spanish only). We should probably summarise the key points in English at some point.
