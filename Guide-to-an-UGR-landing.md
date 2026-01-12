@@ -274,7 +274,10 @@ As for the expentiture receipt form, you must indicate the itinerary and the exp
 
 ### How do I get enrolled in a PhD programme (UGR's one in Psychology)?
 It is important to bear in mind that having been hired for a contract or scholarship does not mean you are directly enrolled in a PhD programme, they consist of two different separate procedures.
+
 First, you need to check the periods of admission and enrollment published at the [website of Escuela de Posgrado](https://escuelaposgrado.ugr.es/doctorado/estudiantes/calendario).
+
+Then, go to ['Oficina Virtual UGR'](oficinavirtual.ugr.es) and log in with your credentials. Once there, search for 'Solicitud de admisión a estudios de Doctorado'. Select the name of the PhD programme: 'Programa de Doctorado en Psicología'.
 
 ## Online resources
 ### **How do I get access to the Oficina Virtual?** 
