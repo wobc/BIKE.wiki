@@ -15,11 +15,11 @@ We expect all core lab members (i.e., predocs, postdocs and PIs) to actively eng
 
 There is a weekly cluster meeting in which we discuss our own projects as well as interesting research from other groups in the form of journal clubs. The date and time of these meetings is decided at the beginning of each semester to accommodate the schedules of core cluster members. Please, do not schedule participants or other meetings on the selected time slot (unless absolutely necessary). A log of our past (and a plan for upcoming) meetings is currently maintained by Johannah Voeller and can be found [here](https://docs.google.com/spreadsheets/d/1-djFS-MrGt-ThuWoMwCUDlBgJ4aZ2P8RjFF1kN0kuQs/edit?usp=sharing). As of right now, meetings take place on: 
 
-**BIKE meetings - Fridays from 10.00 to 11.30** _at the CIMCYC (room to be determined each week)._
+**BIKE meetings - Fridays from 09:30 to 11.00** _at the CIMCYC (room to be determined each week)._
 
 If you are joining the meeting remotely, let other members know so that we can prepare and use the following link https://meet.jit.si/bikelab.
 
-**Cognitive Neuroscience meetings - Mondays at 09.00 am** _at the CIMCYC (Seminario 02)._ 
+**Attention meetings - Wednesday at 09.00 am** _at the CIMCYC (Seminario 02)._ 
 
 To learn more about these sessions, click on here: [Meetings information](https://docs.google.com/spreadsheets/d/18VagB3S-re-PdXOQAXi8jzf2ViFJCv3UzrIDTyJobyw/edit?gid=0#gid=0)
 
