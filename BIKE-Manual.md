@@ -5,9 +5,10 @@
 * [Meetings](#meetings-in-the-cluster) 
 * [Documents](#documents)
 * [Procedures](#procedures)
-* [EEG Data transfer](#eeg-data-transfer)
+
 
 ## General notes on lab culture
+
 This manual is intended as a guide for all members of the BIKE cluster, including undergraduate, graduate, postgraduate and independent researchers. Our aim is to create a rewarding and stimulating environment; you can read more about this on the [BIKE Manifesto](https://github.com/wobc/bikelab/wiki/BIKE-manifesto). This manual is designed to clarify expectations, outline procedures, and document knowledge in a way that promotes transparency, reproducibility, and collaboration. This is a living document, continually evolving with contributions from all lab members to ensure it reflects our collective experience and best practices.
 
 ## Meetings in the cluster
