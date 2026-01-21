@@ -22,7 +22,7 @@ There is a weekly cluster meeting in which we discuss our own projects as well a
 
 If you are joining the meeting remotely, let other members know so that we can prepare and use the following link https://meet.jit.si/bikelab.
 
-**Friday Projects sessions - Last Friday once a month or every two months approximately from 09.30 am _at the CIMCYC (TBD)._
+**Friday Projects sessions - Last Friday once a month or every two months approximately from 09.30 am** _at the CIMCYC (TBD)._
 
 In short, this initiative is aimed at developing ideas which do not specifically need to be linked to sb's line of research, but which may help to think of creative projects apart from our daily routine stuff and perhaps result in future side projects.
 To learn more about these sessions, check this PDF file: [Friday projects' presentation](https://drive.google.com/file/d/1ME3_oxbIbgH1o3rc_xELjYLuvtblduPZ/view?usp=share_link)
