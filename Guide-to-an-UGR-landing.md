@@ -512,7 +512,8 @@ If this is your situation, then you can access your office with the available te
 > [!IMPORTANT]
 > Submitting the request does not mean your booking is accepted. The CIMCYC administrator will go over your request and you will receive an email once it has been approved (usually, the same day). Most of the times, requests are accepted, but it's always a good idea to wait for the actual approval...
 ### **Are there any available spaces for casual meetings?**
-Yes. There is one dedicated room (#304) for small meetings (max. ~6 pp). It's almost always empty (for now...) and you can book it in SUCRE.
+Yes. There is one dedicated room (#304) for small meetings (max. ~6 pp). It's almost always empty (for now...) and you can book it at SUCRE.
+Also, there is a relaxed sofas' room, located at the ground floor of the CIMCYC, called Sala de reuniones 0 which should be booked in advance via [SUCRE](https://sucre.ugr.es/cimcyc/pages/login).
 
 ### How do I use the washer-dryer machine at the CIMCYC?
 First, you need to book room 355 at the CIMCYC, where the washer-dryer machine is placed, this action is carried out via [SUCRE](https://sucre.ugr.es/cimcyc/). Where is room 355? It is located on the CIMCYC ground floor, past the glass door and it is the first room on the right.
