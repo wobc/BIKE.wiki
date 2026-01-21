@@ -18,9 +18,14 @@ We expect all core lab members (i.e., predocs, postdocs and PIs) to actively eng
 
 There is a weekly cluster meeting in which we discuss our own projects as well as interesting research from other groups in the form of journal clubs. The date and time of these meetings is decided at the beginning of each semester to accommodate the schedules of core cluster members. Please, do not schedule participants or other meetings on the selected time slot (unless absolutely necessary). A log of our past (and a plan for upcoming) meetings is currently maintained by Johannah Voeller and can be found [here](https://docs.google.com/spreadsheets/d/1-djFS-MrGt-ThuWoMwCUDlBgJ4aZ2P8RjFF1kN0kuQs/edit?usp=sharing). As of right now, meetings take place on: 
 
-**BIKE meetings - Fridays from 09:30 to 11.00** _at the CIMCYC (room to be determined each week)._
+**BIKE meetings - Fridays from 10.00 to 11.00 am** _at the CIMCYC (room to be determined each week)._
 
 If you are joining the meeting remotely, let other members know so that we can prepare and use the following link https://meet.jit.si/bikelab.
+
+**Friday Projects sessions - Last Friday once a month or every two months approximately from 09.30 am _at the CIMCYC (TBD)._
+
+In short, this initiative is aimed at developing ideas which do not specifically need to be linked to sb's line of research, but which may help to think of creative projects apart from our daily routine stuff and perhaps result in future side projects.
+To learn more about these sessions, check this PDF file: [Friday projects' presentation](https://drive.google.com/file/d/1ME3_oxbIbgH1o3rc_xELjYLuvtblduPZ/view?usp=share_link)
 
 **Attention meetings - Wednesday at 09.00 am** _at the CIMCYC (Seminario 02)._ 
 
