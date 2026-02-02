@@ -141,15 +141,15 @@ When the accommodation is shared, **the invoice must be addressed to one of the 
 
 ### Padova-Rovereto planning: FAQ
 
-#### What does Padova-Rovereto mean?
+#### What does Padova-Rovereto planning mean?
 Some BIKERs would like to attend a couple of meetings at a Irene's research lab in Padova on 4th & 4th May 2026, before going to CAOs conference on 6th-8th May 2026.
 #### Do I need to apply for 2 different PERLICOs?
-No, if you are travelling directly from Padua to Roveretto, there is no need to generate two permits. One permit covering the entire stay is enough.
+No, if you are travelling directly from Padova to Roveretto, there is no need to generate two permits. One permit covering the entire stay is enough.
 #### Could you travel from Granada on Sunday, 3th May and return on Saturday 9th with all the expenses justified?
 According to the regulations on allowances and service commissions, for trips to Europe, you may leave one day before the activity and return one day after it ends. In other words, if you are going to be doing activities in Padova on the 4th, you can leave on the 3rd without any problems; and if the Rovereto conference ends on the 8th, you can return on the 9th. If you request the ‘Entitled to compensation’ ['Con derecho a indemnización'] allowance, you will be reimbursed for the expenses incurred during your stay, within the legally established limits for accommodation and meals.
 #### What type of certificate would they need to present for the stay in Padova, which is basically a series of joint meetings to exchange ideas between labs from Granada and Padova with common lines of research?
 An explanatory report on the activities carried out will be provided, issued and signed by the researcher responsible for the activities at the destination, in this case, Padova.
-#### Is it possible to justify the trip from Padovaa to Rovereto so as not to have to return to Granada, since they are in the same area of Italy?
+#### Is it possible to justify the trip from Padova to Rovereto so as not to have to return to Granada, since they are in the same area of Italy?
 Yes. By providing the relevant documentation for the journeys to be made, such as train, bus or plane tickets.
 
 ### Visiting researchers
