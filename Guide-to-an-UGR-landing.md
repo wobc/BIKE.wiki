@@ -141,8 +141,8 @@ When the accommodation is shared, **the invoice must be addressed to one of the 
 
 ### Padova-Rovereto planning: FAQ
 
-#### What does Padova-Rovereto planning mean?
-Some BIKERs would like to attend a couple of meetings at a Irene's research lab in Padova on 4th & 4th May 2026, before going to CAOs conference on 6th-8th May 2026.
+#### What does the Padova-Rovereto planning mean?
+Some BIKERs would like to attend a couple of meetings at Irene's research lab in Padova on 4th & 5th May 2026, before going to CAOs conference on 6th-8th May 2026.
 #### Do I need to apply for 2 different PERLICOs?
 No, if you are travelling directly from Padova to Roveretto, there is no need to generate two permits. One permit covering the entire stay is enough.
 #### Could I travel from Granada on Sunday, 3th May and return on Saturday 9th with all the expenses justified?
