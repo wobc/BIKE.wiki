@@ -407,6 +407,8 @@ UGRTerm is a bilingual database (Spanish-English) on the academic and institutio
 ### **Autofirma for MacOS**
 In case you need to use AutoFirma from MacOS, it is highly recommended to follow closely this tutorial: https://www.youtube.com/watch?v=lVkdSKJfeJk
 
+### **What can I do if I have lost my conversations on element.io?**
+
 ## Services
 ### Where and how can I print or scan documents?
 The closest copy shop from the CIMCYC is the one within the Faculty of Pharmacy (Campus de Cartuja, s/n, (18071 Granada). To take advantage of their services, it is as simple as sending your files to their mail account (univercopy.farmacia@gmail.com) and then going there to pick your files up. 
