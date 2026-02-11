@@ -780,5 +780,6 @@ If you initially encounter confusion or delays at your *Centro de Salud*, make s
 You can buy a standard card inside any bus for €2, just ask for a 'tarjeta bonobús'. The minimum top-up amount is €5, and you can also top up with €10, €15 and €20. Remember that you must always add funds to it with cash and only with small notes or coins. Each journey costs €0.54, and if you change buses within 1 hour, you will not be charged again.
 
 ### Where can I have lunch near CIMCYC?
+CIMCYC is located at Cartuja Campus where plenty of faculties can be found. The nearest one is the Faculty of Pharmacy where we usually got to the cafeteria to have lunch, you can also bring your own food and warm it up there in the available microwaves. Also, at CIMCYC, there is a room to have lunch at floor 3. The university canteen is 10 mins far from CIMCYC.
 
 ### Which buses are available to get from the CIMCYC to the city centre and viceversa?
