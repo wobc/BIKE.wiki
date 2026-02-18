@@ -542,6 +542,18 @@ First, you need to book room 355 at the CIMCYC, where the washer-dryer machine i
 Currently, there is stock of laundry pods. For you to better understand how this specific washer-dryer machine works, find the following available user guide: https://drive.google.com/file/d/1SGuPx0kZTXPjib-ti1tdMZuLOQQ7799q/view?usp=drive_link .
 Mind that the ideal amount of towels to wash and dry at the same time should be around 10-12 units and it will last around 6 hours. Please, make use of the laundry basket we own for these purposes.
 
+### **Which are the EEG lab rules (lab_01) currently?** 
+
+This guide allows the lab to be shared equally by different researchers, but in an structured and organised way.
+Each EEG ongoing project will get assigned a set of preferential slots al Lab01.
+These preferential slots can be booked only for the researchers in charge of that project. Each project’s responsible person must assure that their slot is booked when having the confirmation of a participant 48 hours before the actual slot. 
+After the 48h-boundary, if the slot is not booked by any member of the project in charge, then this slot would be free for other projects. 
+With each new EEG project, the preferential slots will get redistributed to accommodate the needs of each project. The current status of the preferential slots can be checked out at our EEG_Lab Calendar. 
+
+List of EEG projects currently recruiting: 
+LOC (responsible: Laura Cardós) 
+BRUTE (responsible: Juan Linde-Domingo)
+
 ## Teaching
 ### **Grupo Docente**
 The "Grupo Docente" (i.e. _Teaching group_) is an initiative of some professors from the Faculty of Psychology that aims at enhancing the quality of our teaching. In practice, it consists of meeting once every one or two months to discuss important issues related to teaching. Sometimes these sessions are more practical in nature (e.g., _how can we deal with X situation in class, or what tools can I use to make my class more dynamic?_), and sometimes we discuss more theoretical aspects (e.g., _what is evidence-based teaching and how can we implement it?_).
