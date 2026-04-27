@@ -142,6 +142,9 @@ No, you can't. Only online payments that then require the credit card number etc
 #### Accommodation
 When the accommodation is shared, **the invoice must be addressed to one of the researchers** and the names of all of them must be specified. When calculating the commission, the total amount of the invoice is divided by the number of people who shared it. Also, you will be asked to submit an explanatory note where you have to indicate both the distribution of the invoice total amount and the fact that several people are sharing the accommodation (reasons).
 
+#### What if I have already charged registration & travel expenses to the project cost centre and I will not be able to attend the conference for justified reasons?
+You need to explain and submit your situation to the following link: https://gerencia.ugr.es/form/ae-formulario-de-consultas-comis
+
 ### Padova-Rovereto planning: FAQ
 
 #### What does the Padova-Rovereto planning mean?
