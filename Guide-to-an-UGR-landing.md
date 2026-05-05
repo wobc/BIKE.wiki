@@ -458,6 +458,9 @@ Ergonomics and applied psychosociology, developed by specialists in the field, i
 
 If you believe that your workspace should be equipped with more ergonomic materials, or if you are looking for ways to implement improvements and preventive measures in your daily workplace at UGR, you can contact the staff in the relevant department. You will find further contact details at the following link: https://ssp.ugr.es/informacion/directorio-personal
 
+### How to get a physical stamp?
+Firstly, as a PI, you can send the documents to the UGR Postgraduate School and ask them to sign and seal them. This may require some days of delay. For a more straightforward way, Isabel, the admin at CIMCYC, can also seal them. If you're really in a hurry, a screenshot of the proper seal from the UGR may also be useful.
+
 ## Infrastructure
 ### How do I book a space in a lab?
 This will depend on the lab as spaces are handled different for each lab. Ask your PI about concrete instructions; once you have those instructions, why don't you create an entry here?
