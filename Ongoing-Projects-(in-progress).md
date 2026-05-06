@@ -34,11 +34,12 @@ Semantic congruity, object processing, scene processing, memory encoding, neuroi
 ### Working Team
 * Miriam Tortajada Gomariz
 * Laura Cardós Vicente
+* Luis Cásedas Alcaide
 
 ### PhD students
 * Linda M. Jacob
 
-### Research Support Staff
+### Research Support
 * Elisa M.ª Herguido G.ª-Carpintero
 
 ### Published Work
@@ -113,12 +114,11 @@ Cognitive Neuroscience, fMRI, EEG, MVPA, Predictive processing, Perception
 * Alexandra Woolgar
 * Johannah Voeller
 * Javier Ortiz-Tudela
+* Pablo Moreno Alcaide
+* Almudena
 
 ### PhD students
 Johannah Voeller
-
-### Master Students
-Pablo Moreno
 
 ### Published Work
 TBD
