@@ -300,7 +300,8 @@ Then, go to ['Oficina Virtual UGR'](oficinavirtual.ugr.es) and log in with your 
 
 ### Where to start for an [approval certificate from the Ethics Committee at UGR](https://investigacion.ugr.es/ayudas/comites-etica/instrucciones-ih)?
 
-
+## Experiments
+#### What does the payment procedure consist of?
 
 ## Online resources
 ### **How do I get access to the Oficina Virtual?** 
