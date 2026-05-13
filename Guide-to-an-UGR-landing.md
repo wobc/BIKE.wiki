@@ -301,7 +301,13 @@ Then, go to ['Oficina Virtual UGR'](oficinavirtual.ugr.es) and log in with your 
 ### Where to start for an [approval certificate from the Ethics Committee at UGR](https://investigacion.ugr.es/ayudas/comites-etica/instrucciones-ih)?
 
 ## Experiments
-#### What does the payment procedure consist of?
+#### **What does the participants' payment procedure consist of?**
+For each group of participants, the following documents must be submitted to the secretariat:
+
+- PI report: 'memoria'
+- Excel spreadsheet containing participant data
+- Payment sheet signed by the participant (if it includes a digital signature, it may be submitted via email; however, if it includes a handwritten signature, it must be submitted in person to the department office)
+- Copy of each participant’s ID
 
 ## Online resources
 ### **How do I get access to the Oficina Virtual?** 
