@@ -273,10 +273,10 @@ This happens when this amount comes from more than one payer, if the sum of the 
 
 ### How to proceed to justify conference's expenses? ###
 
-The documents regarding the secondment (_comisión de servicio_) would be as follows:
+The documents regarding the secondment (_comisión de servicio_) would be as follows, also you have here a guide (https://secretariageneral.ugr.es/sites/webugr/secretariageneral/public/inline-files/dietas160408.pdf):
 
 - Perlico
-- Expenditure receipt form (_informe de justificación de gasto_): https://unidadeconomica.ugr.es/pages/gestion_economico_financiera/justificaciondegastosrealizados_nuevo
+- Expenditure receipt form (_informe de justificación de gasto_): https://gerencia.ugr.es/system/files/inline-files/JUSTIFICACIÓN%20DE%20GASTOSv3_cuenta.pdf
 - Invoices/tickets in the name of the commissioner (_comisionado_). If they are originals in paper format, they must be handed in at the secretariat
 - Boarding passes, if applicable
 - Certificate of attendance at the conference
