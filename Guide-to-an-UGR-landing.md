@@ -146,7 +146,7 @@ When the accommodation is shared, **the invoice must be addressed to one of the 
 You need to explain and submit your situation to the following link: https://gerencia.ugr.es/form/ae-formulario-de-consultas-comis
 
 ### How can we organize a conference trip via a travel agency?
-The UGR works with the travel agency (ugr@btravel.com / 958653601). The main advantage is that they can organize transport, accommodation and so on for you in constant contact with the UGR. They charge 5 % for transport and 10 % for accommodation. It can be very convenient for itineraries that requiere a lot of planning and different combinations.
+The UGR works with the travel agency btravel (ugr@btravel.com / 958653601). The main advantage is that they can organize transport, accommodation and so on for you in constant contact with the UGR. They charge 5 % for transport and 10 % for accommodation. It can be very convenient for itineraries that requiere a lot of planning and different combinations.
 
 ### Visiting researchers
 The International Welcome Center has sent us this information in order to officially register the stays of international teaching staff. 
