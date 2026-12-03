@@ -145,18 +145,8 @@ When the accommodation is shared, **the invoice must be addressed to one of the 
 #### What if I have already charged registration & travel expenses to the project cost centre and I will not be able to attend the conference for justified reasons?
 You need to explain and submit your situation to the following link: https://gerencia.ugr.es/form/ae-formulario-de-consultas-comis
 
-### Padova-Rovereto planning: FAQ
-
-#### What does the Padova-Rovereto planning mean?
-Some BIKERs would like to attend a couple of meetings at Irene's research lab in Padova on 4th & 5th May 2026, before going to CAOs conference on 6th-8th May 2026.
-#### Do I need to apply for 2 different PERLICOs?
-No, if you are travelling directly from Padova to Rovereto, there is no need to generate 2 PERLICOs. 1 PERLICO covering the entire stay is enough.
-#### Could I travel from Granada on Sunday, 3th May and return on Saturday 9th with all the expenses justified?
-According to the regulations on allowances and service commissions, for trips to Europe, you may leave one day before the activity and return one day after it ends. In other words, if you are going to be doing activities in Padova on the 4th, you can leave on the 3rd without any problems; and if the Rovereto conference ends on the 8th, you can return on the 9th. If you request the ‘Entitled to compensation’ ['Con derecho a indemnización'] allowance, you will be reimbursed for the expenses incurred during your stay, within the legally established limits for accommodation and meals.
-#### What type of certificate would they need to present for the stay in Padova, which is basically a series of joint meetings to exchange ideas between labs from Granada and Padova with common lines of research?
-An explanatory report on the activities carried out will be provided, issued and signed by the researcher responsible for the activities at the destination, in this case, Padova.
-#### Is it possible to justify the trip from Padova to Rovereto so as not to have to return to Granada, since they are in the same area of Italy?
-Yes. By providing the relevant documentation for the journeys to be made, such as train, bus or plane tickets.
+### How can we organize a conference trip via a travel agency?
+The UGR works with the travel agency (ugr@btravel.com / 958653601). The main advantage is that they can organize transport, accommodation and so on for you in constant contact with the UGR. They charge 5 % for transport and 10 % for accommodation. It can be very convenient for itineraries that requiere a lot of planning and different combinations.
 
 ### Visiting researchers
 The International Welcome Center has sent us this information in order to officially register the stays of international teaching staff. 
